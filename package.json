@@ -1,0 +1,25 @@
+{
+  "name": "runzhi-shici",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "润之诗词 — 毛泽东诗词水墨动画 (WebGPU) 的单仓库：共用引擎 + 每首一部片",
+  "scripts": {
+    "dev": "pnpm --filter @runzhi/studio dev",
+    "build": "pnpm --filter @runzhi/studio build",
+    "typecheck": "tsc --noEmit -p .",
+    "render": "node tools/render.mjs",
+    "brush": "node --import ./tools/brush/register.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@webgpu/types": "0.1.74",
+    "puppeteer-core": "25.14.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  },
+  "packageManager": "pnpm@10.28.2",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

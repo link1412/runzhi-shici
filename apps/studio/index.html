@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>润之诗词</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+      #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+      #view { display: block; background: #000; }
+      #gate {
+        position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+        color: #d8d2c4; font: 15px/1.6 "PingFang SC", "Songti SC", serif; letter-spacing: 0.3em;
+        cursor: pointer; user-select: none; background: #000;
+      }
+      #gate.hidden { display: none; }
+      #fatal { position: fixed; inset: 0; color: #e9b; font: 13px/1.5 ui-monospace, monospace; padding: 24px; white-space: pre-wrap; display: none; background: #100; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"><canvas id="view"></canvas></div>
+    <div id="gate" class="hidden">点击开始</div>
+    <div id="fatal"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

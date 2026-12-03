@@ -1,0 +1,1822 @@
+[
+ {
+  "id": 1,
+  "n": 1,
+  "char": "卜",
+  "kind": "glyph",
+  "col": 1,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1709,
+   9,
+   65,
+   194
+  ],
+  "centroid": [
+   1726.2097,
+   111.3748
+  ],
+  "inkArea": 1921,
+  "cropBox": [
+   1697,
+   0,
+   89,
+   215
+  ],
+  "file": "glyphs/01_卜.png",
+  "density": "density/01_卜.png"
+ },
+ {
+  "id": 2,
+  "n": 2,
+  "char": "算",
+  "kind": "glyph",
+  "col": 1,
+  "page": 1,
+  "split": "cut",
+  "bbox": [
+   1661,
+   198,
+   135,
+   162
+  ],
+  "centroid": [
+   1730.7401,
+   281.5435
+  ],
+  "inkArea": 3835,
+  "cropBox": [
+   1649,
+   186,
+   151,
+   186
+  ],
+  "file": "glyphs/02_算.png",
+  "density": "density/02_算.png"
+ },
+ {
+  "id": 3,
+  "n": 3,
+  "char": "子",
+  "kind": "glyph",
+  "col": 1,
+  "page": 1,
+  "split": "cut",
+  "bbox": [
+   1711,
+   358,
+   72,
+   97
+  ],
+  "centroid": [
+   1741.8321,
+   408.379
+  ],
+  "inkArea": 1068,
+  "cropBox": [
+   1699,
+   346,
+   96,
+   121
+  ],
+  "file": "glyphs/03_子.png",
+  "density": "density/03_子.png"
+ },
+ {
+  "id": 4,
+  "n": 4,
+  "char": "咏",
+  "kind": "glyph",
+  "col": 2,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1628,
+   75,
+   54,
+   79
+  ],
+  "centroid": [
+   1660.2737,
+   119.8107
+  ],
+  "inkArea": 746,
+  "cropBox": [
+   1616,
+   63,
+   78,
+   103
+  ],
+  "file": "glyphs/04_咏.png",
+  "density": "density/04_咏.png"
+ },
+ {
+  "id": 5,
+  "n": 5,
+  "char": "梅",
+  "kind": "glyph",
+  "col": 2,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1599,
+   147,
+   84,
+   106
+  ],
+  "centroid": [
+   1642.8802,
+   200.9227
+  ],
+  "inkArea": 1848,
+  "cropBox": [
+   1587,
+   135,
+   108,
+   130
+  ],
+  "file": "glyphs/05_梅.png",
+  "density": "density/05_梅.png"
+ },
+ {
+  "id": 6,
+  "n": 6,
+  "char": "风",
+  "kind": "glyph",
+  "col": 3,
+  "page": 1,
+  "split": "cut",
+  "bbox": [
+   1461,
+   13,
+   90,
+   120
+  ],
+  "centroid": [
+   1506.5964,
+   68.8497
+  ],
+  "inkArea": 2191,
+  "cropBox": [
+   1449,
+   1,
+   114,
+   144
+  ],
+  "file": "glyphs/06_风.png",
+  "density": "density/06_风.png"
+ },
+ {
+  "id": 7,
+  "n": 7,
+  "char": "雨",
+  "kind": "glyph",
+  "col": 3,
+  "page": 1,
+  "split": "cut",
+  "bbox": [
+   1445,
+   123,
+   87,
+   99
+  ],
+  "centroid": [
+   1488.7127,
+   171.5342
+  ],
+  "inkArea": 1668,
+  "cropBox": [
+   1433,
+   111,
+   111,
+   123
+  ],
+  "file": "glyphs/07_雨.png",
+  "density": "density/07_雨.png"
+ },
+ {
+  "id": 8,
+  "n": 8,
+  "char": "送",
+  "kind": "glyph",
+  "col": 3,
+  "page": 1,
+  "split": "cut",
+  "bbox": [
+   1457,
+   224,
+   64,
+   107
+  ],
+  "centroid": [
+   1491.1645,
+   281.2325
+  ],
+  "inkArea": 955,
+  "cropBox": [
+   1445,
+   212,
+   88,
+   131
+  ],
+  "file": "glyphs/08_送.png",
+  "density": "density/08_送.png"
+ },
+ {
+  "id": 9,
+  "n": 9,
+  "char": "春",
+  "kind": "glyph",
+  "col": 3,
+  "page": 1,
+  "split": "cut",
+  "bbox": [
+   1429,
+   318,
+   97,
+   141
+  ],
+  "centroid": [
+   1487.6383,
+   398.525
+  ],
+  "inkArea": 1722,
+  "cropBox": [
+   1417,
+   306,
+   121,
+   165
+  ],
+  "file": "glyphs/09_春.png",
+  "density": "density/09_春.png"
+ },
+ {
+  "id": 10,
+  "n": 10,
+  "char": "归",
+  "kind": "glyph",
+  "col": 3,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1439,
+   436,
+   115,
+   198
+  ],
+  "centroid": [
+   1492.8998,
+   554.6466
+  ],
+  "inkArea": 3009,
+  "cropBox": [
+   1427,
+   424,
+   139,
+   212
+  ],
+  "file": "glyphs/10_归.png",
+  "density": "density/10_归.png"
+ },
+ {
+  "id": 11,
+  "n": 10,
+  "char": "，",
+  "kind": "punct",
+  "col": 3,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1547,
+   606,
+   15,
+   23
+  ],
+  "centroid": [
+   1556.3547,
+   616.464
+  ],
+  "inkArea": 61,
+  "cropBox": [
+   1535,
+   594,
+   39,
+   42
+  ],
+  "file": "glyphs/10_p1.png",
+  "density": "density/10_p1.png"
+ },
+ {
+  "id": 12,
+  "n": 11,
+  "char": "飞",
+  "kind": "glyph",
+  "col": 4,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1362,
+   22,
+   85,
+   136
+  ],
+  "centroid": [
+   1400.2402,
+   96.3745
+  ],
+  "inkArea": 2159,
+  "cropBox": [
+   1350,
+   10,
+   109,
+   160
+  ],
+  "file": "glyphs/11_飞.png",
+  "density": "density/11_飞.png"
+ },
+ {
+  "id": 13,
+  "n": 12,
+  "char": "雪",
+  "kind": "glyph",
+  "col": 4,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1354,
+   168,
+   74,
+   122
+  ],
+  "centroid": [
+   1396.6472,
+   225.7928
+  ],
+  "inkArea": 1433,
+  "cropBox": [
+   1350,
+   156,
+   90,
+   146
+  ],
+  "file": "glyphs/12_雪.png",
+  "density": "density/12_雪.png"
+ },
+ {
+  "id": 14,
+  "n": 13,
+  "char": "迎",
+  "kind": "glyph",
+  "col": 4,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1366,
+   304,
+   62,
+   86
+  ],
+  "centroid": [
+   1392.0567,
+   352.028
+  ],
+  "inkArea": 953,
+  "cropBox": [
+   1354,
+   292,
+   86,
+   110
+  ],
+  "file": "glyphs/13_迎.png",
+  "density": "density/13_迎.png"
+ },
+ {
+  "id": 15,
+  "n": 14,
+  "char": "春",
+  "kind": "glyph",
+  "col": 4,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1366,
+   390,
+   57,
+   111
+  ],
+  "centroid": [
+   1391.3057,
+   454.3431
+  ],
+  "inkArea": 1038,
+  "cropBox": [
+   1354,
+   378,
+   81,
+   135
+  ],
+  "file": "glyphs/14_春.png",
+  "density": "density/14_春.png"
+ },
+ {
+  "id": 16,
+  "n": 15,
+  "char": "到",
+  "kind": "glyph",
+  "col": 4,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1364,
+   528,
+   60,
+   96
+  ],
+  "centroid": [
+   1393.3196,
+   590.6097
+  ],
+  "inkArea": 904,
+  "cropBox": [
+   1352,
+   516,
+   84,
+   120
+  ],
+  "file": "glyphs/15_到.png",
+  "density": "density/15_到.png"
+ },
+ {
+  "id": 17,
+  "n": 15,
+  "char": "。",
+  "kind": "punct",
+  "col": 4,
+  "page": 1,
+  "split": "clean",
+  "bbox": [
+   1417,
+   610,
+   15,
+   17
+  ],
+  "centroid": [
+   1423.0817,
+   619.1287
+  ],
+  "inkArea": 113,
+  "cropBox": [
+   1405,
+   598,
+   39,
+   38
+  ],
+  "file": "glyphs/15_p1.png",
+  "density": "density/15_p1.png"
+ },
+ {
+  "id": 18,
+  "n": 16,
+  "char": "已",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1287,
+   27,
+   17,
+   24
+  ],
+  "centroid": [
+   1296.6119,
+   37.8514
+  ],
+  "inkArea": 132,
+  "cropBox": [
+   1275,
+   15,
+   41,
+   48
+  ],
+  "file": "glyphs/16_已.png",
+  "density": "density/16_已.png"
+ },
+ {
+  "id": 19,
+  "n": 17,
+  "char": "是",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1271,
+   58,
+   73,
+   151
+  ],
+  "centroid": [
+   1300.82,
+   124.8776
+  ],
+  "inkArea": 1465,
+  "cropBox": [
+   1259,
+   46,
+   91,
+   175
+  ],
+  "file": "glyphs/17_是.png",
+  "density": "density/17_是.png"
+ },
+ {
+  "id": 20,
+  "n": 18,
+  "char": "悬",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1230,
+   227,
+   113,
+   136
+  ],
+  "centroid": [
+   1285.9842,
+   298.6018
+  ],
+  "inkArea": 2093,
+  "cropBox": [
+   1218,
+   215,
+   132,
+   160
+  ],
+  "file": "glyphs/18_悬.png",
+  "density": "density/18_悬.png"
+ },
+ {
+  "id": 21,
+  "n": 19,
+  "char": "崖",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1259,
+   350,
+   71,
+   121
+  ],
+  "centroid": [
+   1288.1382,
+   414.0681
+  ],
+  "inkArea": 1248,
+  "cropBox": [
+   1247,
+   338,
+   95,
+   145
+  ],
+  "file": "glyphs/19_崖.png",
+  "density": "density/19_崖.png"
+ },
+ {
+  "id": 22,
+  "n": 20,
+  "char": "百",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "cut",
+  "bbox": [
+   1280,
+   472,
+   26,
+   49
+  ],
+  "centroid": [
+   1294.2939,
+   495.5648
+  ],
+  "inkArea": 356,
+  "cropBox": [
+   1268,
+   460,
+   50,
+   73
+  ],
+  "file": "glyphs/20_百.png",
+  "density": "density/20_百.png"
+ },
+ {
+  "id": 23,
+  "n": 21,
+  "char": "丈",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "cut",
+  "bbox": [
+   1256,
+   520,
+   74,
+   64
+  ],
+  "centroid": [
+   1286.5064,
+   554.8684
+  ],
+  "inkArea": 652,
+  "cropBox": [
+   1244,
+   508,
+   98,
+   88
+  ],
+  "file": "glyphs/21_丈.png",
+  "density": "density/21_丈.png"
+ },
+ {
+  "id": 24,
+  "n": 22,
+  "char": "冰",
+  "kind": "glyph",
+  "col": 5,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1261,
+   578,
+   52,
+   48
+  ],
+  "centroid": [
+   1292.2601,
+   606.0508
+  ],
+  "inkArea": 378,
+  "cropBox": [
+   1249,
+   566,
+   76,
+   65
+  ],
+  "file": "glyphs/22_冰.png",
+  "density": "density/22_冰.png"
+ },
+ {
+  "id": 25,
+  "n": 22,
+  "char": "，",
+  "kind": "punct",
+  "col": 5,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1318,
+   614,
+   8,
+   15
+  ],
+  "centroid": [
+   1322.5143,
+   620.6133
+  ],
+  "inkArea": 36,
+  "cropBox": [
+   1306,
+   602,
+   32,
+   29
+  ],
+  "file": "glyphs/22_p1.png",
+  "density": "density/22_p1.png"
+ },
+ {
+  "id": 26,
+  "n": 23,
+  "char": "犹",
+  "kind": "glyph",
+  "col": 6,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1151,
+   9,
+   113,
+   142
+  ],
+  "centroid": [
+   1204.2078,
+   86.355
+  ],
+  "inkArea": 2732,
+  "cropBox": [
+   1139,
+   0,
+   137,
+   163
+  ],
+  "file": "glyphs/23_犹.png",
+  "density": "density/23_犹.png"
+ },
+ {
+  "id": 27,
+  "n": 24,
+  "char": "有",
+  "kind": "glyph",
+  "col": 6,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1194,
+   181,
+   35,
+   84
+  ],
+  "centroid": [
+   1207.8262,
+   229.5856
+  ],
+  "inkArea": 719,
+  "cropBox": [
+   1182,
+   169,
+   59,
+   108
+  ],
+  "file": "glyphs/24_有.png",
+  "density": "density/24_有.png"
+ },
+ {
+  "id": 28,
+  "n": 25,
+  "char": "花",
+  "kind": "glyph",
+  "col": 6,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1164,
+   270,
+   85,
+   129
+  ],
+  "centroid": [
+   1205.4704,
+   349.7863
+  ],
+  "inkArea": 2570,
+  "cropBox": [
+   1152,
+   258,
+   109,
+   153
+  ],
+  "file": "glyphs/25_花.png",
+  "density": "density/25_花.png"
+ },
+ {
+  "id": 29,
+  "n": 26,
+  "char": "枝",
+  "kind": "glyph",
+  "col": 6,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1147,
+   399,
+   97,
+   135
+  ],
+  "centroid": [
+   1194.0957,
+   474.0557
+  ],
+  "inkArea": 2476,
+  "cropBox": [
+   1135,
+   387,
+   121,
+   159
+  ],
+  "file": "glyphs/26_枝.png",
+  "density": "density/26_枝.png"
+ },
+ {
+  "id": 30,
+  "n": 27,
+  "char": "俏",
+  "kind": "glyph",
+  "col": 6,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1150,
+   538,
+   77,
+   90
+  ],
+  "centroid": [
+   1195.9008,
+   587.1041
+  ],
+  "inkArea": 1232,
+  "cropBox": [
+   1138,
+   526,
+   101,
+   105
+  ],
+  "file": "glyphs/27_俏.png",
+  "density": "density/27_俏.png"
+ },
+ {
+  "id": 31,
+  "n": 27,
+  "char": "。",
+  "kind": "punct",
+  "col": 6,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1228,
+   608,
+   14,
+   15
+  ],
+  "centroid": [
+   1234.4246,
+   614.6499
+  ],
+  "inkArea": 102,
+  "cropBox": [
+   1216,
+   596,
+   38,
+   35
+  ],
+  "file": "glyphs/27_p1.png",
+  "density": "density/27_p1.png"
+ },
+ {
+  "id": 32,
+  "n": 28,
+  "char": "俏",
+  "kind": "glyph",
+  "col": 7,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1030,
+   107,
+   120,
+   192
+  ],
+  "centroid": [
+   1098.9214,
+   210.1287
+  ],
+  "inkArea": 3491,
+  "cropBox": [
+   1018,
+   95,
+   144,
+   216
+  ],
+  "file": "glyphs/28_俏.png",
+  "density": "density/28_俏.png"
+ },
+ {
+  "id": 33,
+  "n": 29,
+  "char": "也",
+  "kind": "glyph",
+  "col": 7,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1081,
+   300,
+   52,
+   50
+  ],
+  "centroid": [
+   1105.4815,
+   325.0578
+  ],
+  "inkArea": 557,
+  "cropBox": [
+   1069,
+   288,
+   76,
+   74
+  ],
+  "file": "glyphs/29_也.png",
+  "density": "density/29_也.png"
+ },
+ {
+  "id": 34,
+  "n": 30,
+  "char": "不",
+  "kind": "glyph",
+  "col": 7,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1073,
+   360,
+   59,
+   53
+  ],
+  "centroid": [
+   1101.3438,
+   387.3862
+  ],
+  "inkArea": 357,
+  "cropBox": [
+   1061,
+   348,
+   83,
+   77
+  ],
+  "file": "glyphs/30_不.png",
+  "density": "density/30_不.png"
+ },
+ {
+  "id": 35,
+  "n": 31,
+  "char": "争",
+  "kind": "glyph",
+  "col": 7,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1079,
+   412,
+   54,
+   117
+  ],
+  "centroid": [
+   1113.0733,
+   467.8412
+  ],
+  "inkArea": 885,
+  "cropBox": [
+   1067,
+   400,
+   78,
+   141
+  ],
+  "file": "glyphs/31_争.png",
+  "density": "density/31_争.png"
+ },
+ {
+  "id": 36,
+  "n": 32,
+  "char": "春",
+  "kind": "glyph",
+  "col": 7,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1080,
+   539,
+   59,
+   84
+  ],
+  "centroid": [
+   1106.4966,
+   589.7178
+  ],
+  "inkArea": 1046,
+  "cropBox": [
+   1068,
+   527,
+   83,
+   104
+  ],
+  "file": "glyphs/32_春.png",
+  "density": "density/32_春.png"
+ },
+ {
+  "id": 37,
+  "n": 32,
+  "char": "，",
+  "kind": "punct",
+  "col": 7,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   1141,
+   613,
+   10,
+   14
+  ],
+  "centroid": [
+   1145.9906,
+   618.3687
+  ],
+  "inkArea": 47,
+  "cropBox": [
+   1129,
+   601,
+   34,
+   30
+  ],
+  "file": "glyphs/32_p1.png",
+  "density": "density/32_p1.png"
+ },
+ {
+  "id": 38,
+  "n": 33,
+  "char": "只",
+  "kind": "glyph",
+  "col": 8,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   928,
+   26,
+   102,
+   106
+  ],
+  "centroid": [
+   973.8084,
+   72.9433
+  ],
+  "inkArea": 1921,
+  "cropBox": [
+   916,
+   14,
+   126,
+   130
+  ],
+  "file": "glyphs/33_只.png",
+  "density": "density/33_只.png"
+ },
+ {
+  "id": 39,
+  "n": 34,
+  "char": "把",
+  "kind": "glyph",
+  "col": 8,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   910,
+   127,
+   117,
+   138
+  ],
+  "centroid": [
+   973.062,
+   198.0577
+  ],
+  "inkArea": 2933,
+  "cropBox": [
+   900,
+   115,
+   139,
+   162
+  ],
+  "file": "glyphs/34_把.png",
+  "density": "density/34_把.png"
+ },
+ {
+  "id": 40,
+  "n": 35,
+  "char": "春",
+  "kind": "glyph",
+  "col": 8,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   942,
+   256,
+   70,
+   125
+  ],
+  "centroid": [
+   982.6904,
+   332.6347
+  ],
+  "inkArea": 1594,
+  "cropBox": [
+   930,
+   244,
+   94,
+   149
+  ],
+  "file": "glyphs/35_春.png",
+  "density": "density/35_春.png"
+ },
+ {
+  "id": 41,
+  "n": 36,
+  "char": "来",
+  "kind": "glyph",
+  "col": 8,
+  "page": 2,
+  "split": "clean",
+  "bbox": [
+   957,
+   390,
+   86,
+   220
+  ],
+  "centroid": [
+   985.8947,
+   513.13
+  ],
+  "inkArea": 2752,
+  "cropBox": [
+   945,
+   378,
+   110,
+   244
+  ],
+  "file": "glyphs/36_来.png",
+  "density": "density/36_来.png"
+ },
+ {
+  "id": 42,
+  "n": 37,
+  "char": "报",
+  "kind": "glyph",
+  "col": 9,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   738,
+   11,
+   141,
+   275
+  ],
+  "centroid": [
+   806.442,
+   155.8103
+  ],
+  "inkArea": 8068,
+  "cropBox": [
+   726,
+   0,
+   165,
+   298
+  ],
+  "file": "glyphs/37_报.png",
+  "density": "density/37_报.png"
+ },
+ {
+  "id": 43,
+  "n": 37,
+  "char": "。",
+  "kind": "punct",
+  "col": 9,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   864,
+   267,
+   13,
+   13
+  ],
+  "centroid": [
+   869.5708,
+   273.7872
+  ],
+  "inkArea": 77,
+  "cropBox": [
+   852,
+   255,
+   37,
+   37
+  ],
+  "file": "glyphs/37_p1.png",
+  "density": "density/37_p1.png"
+ },
+ {
+  "id": 44,
+  "n": 38,
+  "char": "待",
+  "kind": "glyph",
+  "col": 9,
+  "page": 3,
+  "split": "cut",
+  "bbox": [
+   798,
+   293,
+   60,
+   80
+  ],
+  "centroid": [
+   829.5687,
+   336.9091
+  ],
+  "inkArea": 746,
+  "cropBox": [
+   786,
+   281,
+   84,
+   104
+  ],
+  "file": "glyphs/38_待.png",
+  "density": "density/38_待.png"
+ },
+ {
+  "id": 45,
+  "n": 39,
+  "char": "到",
+  "kind": "glyph",
+  "col": 9,
+  "page": 3,
+  "split": "cut",
+  "bbox": [
+   803,
+   372,
+   51,
+   75
+  ],
+  "centroid": [
+   823.5217,
+   414.8436
+  ],
+  "inkArea": 552,
+  "cropBox": [
+   791,
+   360,
+   75,
+   99
+  ],
+  "file": "glyphs/39_到.png",
+  "density": "density/39_到.png"
+ },
+ {
+  "id": 46,
+  "n": 40,
+  "char": "山",
+  "kind": "glyph",
+  "col": 9,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   800,
+   460,
+   70,
+   57
+  ],
+  "centroid": [
+   832.531,
+   494.9516
+  ],
+  "inkArea": 482,
+  "cropBox": [
+   788,
+   448,
+   94,
+   81
+  ],
+  "file": "glyphs/40_山.png",
+  "density": "density/40_山.png"
+ },
+ {
+  "id": 47,
+  "n": 41,
+  "char": "花",
+  "kind": "glyph",
+  "col": 9,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   811,
+   517,
+   73,
+   102
+  ],
+  "centroid": [
+   844.0923,
+   581.2899
+  ],
+  "inkArea": 1083,
+  "cropBox": [
+   799,
+   505,
+   97,
+   125
+  ],
+  "file": "glyphs/41_花.png",
+  "density": "density/41_花.png"
+ },
+ {
+  "id": 48,
+  "n": 42,
+  "char": "烂",
+  "kind": "glyph",
+  "col": 10,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   665,
+   38,
+   77,
+   141
+  ],
+  "centroid": [
+   701.0941,
+   107.2707
+  ],
+  "inkArea": 2832,
+  "cropBox": [
+   653,
+   26,
+   101,
+   165
+  ],
+  "file": "glyphs/42_烂.png",
+  "density": "density/42_烂.png"
+ },
+ {
+  "id": 49,
+  "n": 43,
+  "char": "漫",
+  "kind": "glyph",
+  "col": 10,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   626,
+   210,
+   146,
+   251
+  ],
+  "centroid": [
+   701.7595,
+   290.2193
+  ],
+  "inkArea": 3718,
+  "cropBox": [
+   614,
+   198,
+   170,
+   275
+  ],
+  "file": "glyphs/43_漫.png",
+  "density": "density/43_漫.png"
+ },
+ {
+  "id": 50,
+  "n": 44,
+  "char": "时",
+  "kind": "glyph",
+  "col": 10,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   612,
+   353,
+   182,
+   268
+  ],
+  "centroid": [
+   714.4426,
+   484.281
+  ],
+  "inkArea": 6043,
+  "cropBox": [
+   600,
+   341,
+   206,
+   289
+  ],
+  "file": "glyphs/44_时.png",
+  "density": "density/44_时.png"
+ },
+ {
+  "id": 51,
+  "n": 44,
+  "char": "，",
+  "kind": "punct",
+  "col": 10,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   782,
+   565,
+   15,
+   21
+  ],
+  "centroid": [
+   790.9395,
+   574.6173
+  ],
+  "inkArea": 79,
+  "cropBox": [
+   770,
+   553,
+   39,
+   45
+  ],
+  "file": "glyphs/44_p1.png",
+  "density": "density/44_p1.png"
+ },
+ {
+  "id": 52,
+  "n": 45,
+  "char": "她",
+  "kind": "glyph",
+  "col": 11,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   481,
+   22,
+   153,
+   149
+  ],
+  "centroid": [
+   558.4063,
+   92.5621
+  ],
+  "inkArea": 3969,
+  "cropBox": [
+   469,
+   10,
+   177,
+   173
+  ],
+  "file": "glyphs/45_她.png",
+  "density": "density/45_她.png"
+ },
+ {
+  "id": 53,
+  "n": 46,
+  "char": "在",
+  "kind": "glyph",
+  "col": 11,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   556,
+   131,
+   39,
+   70
+  ],
+  "centroid": [
+   579.3145,
+   167.8882
+  ],
+  "inkArea": 1002,
+  "cropBox": [
+   544,
+   119,
+   63,
+   94
+  ],
+  "file": "glyphs/46_在.png",
+  "density": "density/46_在.png"
+ },
+ {
+  "id": 54,
+  "n": 47,
+  "char": "丛",
+  "kind": "glyph",
+  "col": 11,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   474,
+   204,
+   160,
+   254
+  ],
+  "centroid": [
+   557.9941,
+   327.5098
+  ],
+  "inkArea": 6547,
+  "cropBox": [
+   462,
+   192,
+   184,
+   278
+  ],
+  "file": "glyphs/47_丛.png",
+  "density": "density/47_丛.png"
+ },
+ {
+  "id": 55,
+  "n": 48,
+  "char": "中",
+  "kind": "glyph",
+  "col": 11,
+  "page": 3,
+  "split": "clean",
+  "bbox": [
+   516,
+   451,
+   86,
+   173
+  ],
+  "centroid": [
+   558.7304,
+   526.476
+  ],
+  "inkArea": 2104,
+  "cropBox": [
+   504,
+   439,
+   110,
+   191
+  ],
+  "file": "glyphs/48_中.png",
+  "density": "density/48_中.png"
+ },
+ {
+  "id": 56,
+  "n": 49,
+  "char": "笑",
+  "kind": "glyph",
+  "col": 12,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   341,
+   13,
+   84,
+   163
+  ],
+  "centroid": [
+   382.9042,
+   98.9112
+  ],
+  "inkArea": 2524,
+  "cropBox": [
+   329,
+   1,
+   108,
+   187
+  ],
+  "file": "glyphs/49_笑.png",
+  "density": "density/49_笑.png"
+ },
+ {
+  "id": 57,
+  "n": 49,
+  "char": "。",
+  "kind": "punct",
+  "col": 12,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   414,
+   193,
+   17,
+   18
+  ],
+  "centroid": [
+   420.9494,
+   201.8013
+  ],
+  "inkArea": 163,
+  "cropBox": [
+   402,
+   181,
+   41,
+   42
+  ],
+  "file": "glyphs/49_p1.png",
+  "density": "density/49_p1.png"
+ },
+ {
+  "id": 58,
+  "n": 50,
+  "char": "一",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   398,
+   274,
+   17,
+   10
+  ],
+  "centroid": [
+   407.5076,
+   278.1698
+  ],
+  "inkArea": 50,
+  "cropBox": [
+   386,
+   262,
+   41,
+   34
+  ],
+  "file": "glyphs/50_一.png",
+  "density": "density/50_一.png"
+ },
+ {
+  "id": 59,
+  "n": 51,
+  "char": "九",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   401,
+   285,
+   20,
+   22
+  ],
+  "centroid": [
+   411.1122,
+   294.5999
+  ],
+  "inkArea": 134,
+  "cropBox": [
+   389,
+   273,
+   44,
+   46
+  ],
+  "file": "glyphs/51_九.png",
+  "density": "density/51_九.png"
+ },
+ {
+  "id": 60,
+  "n": 52,
+  "char": "六",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   392,
+   302,
+   24,
+   33
+  ],
+  "centroid": [
+   404.388,
+   319.2629
+  ],
+  "inkArea": 126,
+  "cropBox": [
+   380,
+   290,
+   48,
+   57
+  ],
+  "file": "glyphs/52_六.png",
+  "density": "density/52_六.png"
+ },
+ {
+  "id": 61,
+  "n": 53,
+  "char": "二",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   397,
+   338,
+   18,
+   19
+  ],
+  "centroid": [
+   406.3974,
+   347.5436
+  ],
+  "inkArea": 98,
+  "cropBox": [
+   385,
+   326,
+   42,
+   43
+  ],
+  "file": "glyphs/53_二.png",
+  "density": "density/53_二.png"
+ },
+ {
+  "id": 62,
+  "n": 54,
+  "char": "年",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   393,
+   365,
+   21,
+   71
+  ],
+  "centroid": [
+   405.8982,
+   402.0953
+  ],
+  "inkArea": 389,
+  "cropBox": [
+   381,
+   353,
+   45,
+   95
+  ],
+  "file": "glyphs/54_年.png",
+  "density": "density/54_年.png"
+ },
+ {
+  "id": 63,
+  "n": 55,
+  "char": "一",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   391,
+   449,
+   24,
+   15
+  ],
+  "centroid": [
+   404.6343,
+   455.8165
+  ],
+  "inkArea": 65,
+  "cropBox": [
+   379,
+   437,
+   48,
+   39
+  ],
+  "file": "glyphs/55_一.png",
+  "density": "density/55_一.png"
+ },
+ {
+  "id": 64,
+  "n": 56,
+  "char": "月",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   392,
+   462,
+   26,
+   51
+  ],
+  "centroid": [
+   407.7013,
+   491.7707
+  ],
+  "inkArea": 300,
+  "cropBox": [
+   380,
+   450,
+   50,
+   75
+  ],
+  "file": "glyphs/56_月.png",
+  "density": "density/56_月.png"
+ },
+ {
+  "id": 65,
+  "n": 57,
+  "char": "作",
+  "kind": "glyph",
+  "col": 13,
+  "page": 4,
+  "split": "clean",
+  "bbox": [
+   371,
+   518,
+   61,
+   73
+  ],
+  "centroid": [
+   405.02,
+   549.2601
+  ],
+  "inkArea": 746,
+  "cropBox": [
+   359,
+   506,
+   85,
+   97
+  ],
+  "file": "glyphs/57_作.png",
+  "density": "density/57_作.png"
+ }
+]

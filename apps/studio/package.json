@@ -1,0 +1,15 @@
+{
+  "name": "@runzhi/studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "片场：在浏览器里播放、调试、导出任何一部片（?film=<id>）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node ../../tools/copy-assets.mjs"
+  },
+  "dependencies": {
+    "@runzhi/engine": "workspace:*",
+    "@runzhi/busuanzi-yongmei": "workspace:*"
+  }
+}

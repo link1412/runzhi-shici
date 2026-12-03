@@ -1,0 +1,13 @@
+{
+ "source": "Y01 relief_painting_s0 (Zou Fulei, Breath of Spring, 1360: dry-brush streaks measured, then synthesized), with hair lines below its resolution (Gaussian noise, 0.07 mm across × 2.5 mm along, 0.45 of its normal score; seed 7)",
+ "rows": 1024,
+ "cols": 256,
+ "axes": "row-major; rows = u along the hair (periodic), cols = v across one brush width",
+ "value": "h = byte / 255, equalized: the share of the map lower than it (1 reaches down first); h > 1 - f covers f of it",
+ "sizedFor": {
+  "widthMm": 8.0,
+  "alongWidths": 16.0
+ },
+ "coverage50": 0.5,
+ "plateau": 0.048370361328125
+}

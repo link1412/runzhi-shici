@@ -1,0 +1,35 @@
+{
+  "grid": {
+    "L0": 8,
+    "L1": 104,
+    "nL": 25,
+    "a0": -40,
+    "a1": 72,
+    "na": 29,
+    "b0": -48,
+    "b1": 84,
+    "nb": 34
+  },
+  "cmax": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    2,
+    2,
+    2,
+    1
+  ],
+  "encoding": "per cell 12 bytes: round(255 sqrt(c / cmax)) for the nine pigments in palette order, 3 zero bytes; L fastest, then a, then b",
+  "hash": "9d9b3b1c",
+  "sha256": "4bc001f37fd4d66839c5060bd3bd8d5f6c7d11fde6994df0c19ab709e6a6315e",
+  "stats": {
+    "cells": 24650,
+    "dE_median": 8.372421264648438,
+    "dE_p90": 15.13708209991455,
+    "flipRate": 0.24287881341648407,
+    "seconds": 21.90744325,
+    "workers": 8
+  }
+}

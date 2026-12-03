@@ -1,0 +1,2336 @@
+{
+ "units": "scan px (T01's B/W source); density/arrival maps are scale× that",
+ "scale": 4,
+ "paceScale": 0.4920071548906339,
+ "columnAxis": {
+  "1": [
+   0.05116,
+   1719.26186
+  ],
+  "2": [
+   0.0,
+   1651.57695
+  ],
+  "3": [
+   -0.02143,
+   1499.72342
+  ],
+  "4": [
+   -0.01576,
+   1400.13328
+  ],
+  "5": [
+   -0.01449,
+   1297.32915
+  ],
+  "6": [
+   -0.02394,
+   1209.76795
+  ],
+  "7": [
+   0.02425,
+   1095.45842
+  ],
+  "8": [
+   0.03151,
+   970.06541
+  ],
+  "9": [
+   0.07982,
+   795.56072
+  ],
+  "10": [
+   0.03571,
+   695.26966
+  ],
+  "11": [
+   -0.02037,
+   569.28609
+  ],
+  "12": [
+   0.0,
+   382.9042
+  ],
+  "13": [
+   -0.00939,
+   410.26683
+  ]
+ },
+ "glyphs": [
+  {
+   "id": 1,
+   "n": 1,
+   "char": "卜",
+   "kind": "glyph",
+   "stem": "01_卜",
+   "arrival": "arrival/01_卜.png",
+   "paths": "paths/01_卜.json",
+   "density": "../t01/density/01_卜.png",
+   "duration": 0.3056,
+   "strokes": 2,
+   "size": [
+    356,
+    860
+   ],
+   "cropBox": [
+    1697,
+    0,
+    89,
+    215
+   ],
+   "bbox": [
+    1709,
+    9,
+    65,
+    194
+   ],
+   "centroid": [
+    1726.21,
+    111.37
+   ],
+   "col": 1,
+   "axisDx": 1.25,
+   "advance": 189
+  },
+  {
+   "id": 2,
+   "n": 2,
+   "char": "算",
+   "kind": "glyph",
+   "stem": "02_算",
+   "arrival": "arrival/02_算.png",
+   "paths": "paths/02_算.json",
+   "density": "../t01/density/02_算.png",
+   "duration": 0.75,
+   "strokes": 7,
+   "size": [
+    604,
+    744
+   ],
+   "cropBox": [
+    1649,
+    186,
+    151,
+    186
+   ],
+   "bbox": [
+    1661,
+    198,
+    135,
+    162
+   ],
+   "centroid": [
+    1730.74,
+    281.54
+   ],
+   "col": 1,
+   "axisDx": -2.93,
+   "advance": 160
+  },
+  {
+   "id": 3,
+   "n": 3,
+   "char": "子",
+   "kind": "glyph",
+   "stem": "03_子",
+   "arrival": "arrival/03_子.png",
+   "paths": "paths/03_子.json",
+   "density": "../t01/density/03_子.png",
+   "duration": 0.3,
+   "strokes": 1,
+   "size": [
+    384,
+    484
+   ],
+   "cropBox": [
+    1699,
+    346,
+    96,
+    121
+   ],
+   "bbox": [
+    1711,
+    358,
+    72,
+    97
+   ],
+   "centroid": [
+    1741.83,
+    408.38
+   ],
+   "col": 1,
+   "axisDx": 1.68,
+   "advance": null
+  },
+  {
+   "id": 4,
+   "n": 4,
+   "char": "咏",
+   "kind": "glyph",
+   "stem": "04_咏",
+   "arrival": "arrival/04_咏.png",
+   "paths": "paths/04_咏.json",
+   "density": "../t01/density/04_咏.png",
+   "duration": 0.5515,
+   "strokes": 6,
+   "size": [
+    312,
+    412
+   ],
+   "cropBox": [
+    1616,
+    63,
+    78,
+    103
+   ],
+   "bbox": [
+    1628,
+    75,
+    54,
+    79
+   ],
+   "centroid": [
+    1660.27,
+    119.81
+   ],
+   "col": 2,
+   "axisDx": 8.7,
+   "advance": 72
+  },
+  {
+   "id": 5,
+   "n": 5,
+   "char": "梅",
+   "kind": "glyph",
+   "stem": "05_梅",
+   "arrival": "arrival/05_梅.png",
+   "paths": "paths/05_梅.json",
+   "density": "../t01/density/05_梅.png",
+   "duration": 0.7258,
+   "strokes": 5,
+   "size": [
+    432,
+    520
+   ],
+   "cropBox": [
+    1587,
+    135,
+    108,
+    130
+   ],
+   "bbox": [
+    1599,
+    147,
+    84,
+    106
+   ],
+   "centroid": [
+    1642.88,
+    200.92
+   ],
+   "col": 2,
+   "axisDx": -8.7,
+   "advance": null
+  },
+  {
+   "id": 6,
+   "n": 6,
+   "char": "风",
+   "kind": "glyph",
+   "stem": "06_风",
+   "arrival": "arrival/06_风.png",
+   "paths": "paths/06_风.json",
+   "density": "../t01/density/06_风.png",
+   "duration": 0.4235,
+   "strokes": 2,
+   "size": [
+    456,
+    576
+   ],
+   "cropBox": [
+    1449,
+    1,
+    114,
+    144
+   ],
+   "bbox": [
+    1461,
+    13,
+    90,
+    120
+   ],
+   "centroid": [
+    1506.6,
+    68.85
+   ],
+   "col": 3,
+   "axisDx": 8.35,
+   "advance": 110
+  },
+  {
+   "id": 7,
+   "n": 7,
+   "char": "雨",
+   "kind": "glyph",
+   "stem": "07_雨",
+   "arrival": "arrival/07_雨.png",
+   "paths": "paths/07_雨.json",
+   "density": "../t01/density/07_雨.png",
+   "duration": 0.7225,
+   "strokes": 6,
+   "size": [
+    444,
+    492
+   ],
+   "cropBox": [
+    1433,
+    111,
+    111,
+    123
+   ],
+   "bbox": [
+    1445,
+    123,
+    87,
+    99
+   ],
+   "centroid": [
+    1488.71,
+    171.53
+   ],
+   "col": 3,
+   "axisDx": -7.33,
+   "advance": 101
+  },
+  {
+   "id": 8,
+   "n": 8,
+   "char": "送",
+   "kind": "glyph",
+   "stem": "08_送",
+   "arrival": "arrival/08_送.png",
+   "paths": "paths/08_送.json",
+   "density": "../t01/density/08_送.png",
+   "duration": 0.5112,
+   "strokes": 4,
+   "size": [
+    352,
+    524
+   ],
+   "cropBox": [
+    1445,
+    212,
+    88,
+    131
+   ],
+   "bbox": [
+    1457,
+    224,
+    64,
+    107
+   ],
+   "centroid": [
+    1491.16,
+    281.23
+   ],
+   "col": 3,
+   "axisDx": -2.53,
+   "advance": 94
+  },
+  {
+   "id": 9,
+   "n": 9,
+   "char": "春",
+   "kind": "glyph",
+   "stem": "09_春",
+   "arrival": "arrival/09_春.png",
+   "paths": "paths/09_春.json",
+   "density": "../t01/density/09_春.png",
+   "duration": 0.6369,
+   "strokes": 4,
+   "size": [
+    484,
+    660
+   ],
+   "cropBox": [
+    1417,
+    306,
+    121,
+    165
+   ],
+   "bbox": [
+    1429,
+    318,
+    97,
+    141
+   ],
+   "centroid": [
+    1487.64,
+    398.52
+   ],
+   "col": 3,
+   "axisDx": -3.54,
+   "advance": 118
+  },
+  {
+   "id": 10,
+   "n": 10,
+   "char": "归",
+   "kind": "glyph",
+   "stem": "10_归",
+   "arrival": "arrival/10_归.png",
+   "paths": "paths/10_归.json",
+   "density": "../t01/density/10_归.png",
+   "duration": 0.75,
+   "strokes": 5,
+   "size": [
+    556,
+    848
+   ],
+   "cropBox": [
+    1427,
+    424,
+    139,
+    212
+   ],
+   "bbox": [
+    1439,
+    436,
+    115,
+    198
+   ],
+   "centroid": [
+    1492.9,
+    554.65
+   ],
+   "col": 3,
+   "axisDx": 5.06,
+   "advance": 170
+  },
+  {
+   "id": 11,
+   "n": 10,
+   "char": "，",
+   "kind": "punct",
+   "stem": "10_p1",
+   "arrival": "arrival/10_p1.png",
+   "paths": "paths/10_p1.json",
+   "density": "../t01/density/10_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    156,
+    168
+   ],
+   "cropBox": [
+    1535,
+    594,
+    39,
+    42
+   ],
+   "bbox": [
+    1547,
+    606,
+    15,
+    23
+   ],
+   "centroid": [
+    1556.35,
+    616.46
+   ],
+   "col": 3,
+   "axisDx": 69.84,
+   "advance": null
+  },
+  {
+   "id": 12,
+   "n": 11,
+   "char": "飞",
+   "kind": "glyph",
+   "stem": "11_飞",
+   "arrival": "arrival/11_飞.png",
+   "paths": "paths/11_飞.json",
+   "density": "../t01/density/11_飞.png",
+   "duration": 0.4998,
+   "strokes": 1,
+   "size": [
+    436,
+    640
+   ],
+   "cropBox": [
+    1350,
+    10,
+    109,
+    160
+   ],
+   "bbox": [
+    1362,
+    22,
+    85,
+    136
+   ],
+   "centroid": [
+    1400.24,
+    96.37
+   ],
+   "col": 4,
+   "axisDx": 1.63,
+   "advance": 146
+  },
+  {
+   "id": 13,
+   "n": 12,
+   "char": "雪",
+   "kind": "glyph",
+   "stem": "12_雪",
+   "arrival": "arrival/12_雪.png",
+   "paths": "paths/12_雪.json",
+   "density": "../t01/density/12_雪.png",
+   "duration": 0.5742,
+   "strokes": 4,
+   "size": [
+    360,
+    584
+   ],
+   "cropBox": [
+    1350,
+    156,
+    90,
+    146
+   ],
+   "bbox": [
+    1354,
+    168,
+    74,
+    122
+   ],
+   "centroid": [
+    1396.65,
+    225.79
+   ],
+   "col": 4,
+   "axisDx": 0.07,
+   "advance": 136
+  },
+  {
+   "id": 14,
+   "n": 13,
+   "char": "迎",
+   "kind": "glyph",
+   "stem": "13_迎",
+   "arrival": "arrival/13_迎.png",
+   "paths": "paths/13_迎.json",
+   "density": "../t01/density/13_迎.png",
+   "duration": 0.5665,
+   "strokes": 5,
+   "size": [
+    344,
+    440
+   ],
+   "cropBox": [
+    1354,
+    292,
+    86,
+    110
+   ],
+   "bbox": [
+    1366,
+    304,
+    62,
+    86
+   ],
+   "centroid": [
+    1392.06,
+    352.03
+   ],
+   "col": 4,
+   "axisDx": -2.53,
+   "advance": 86
+  },
+  {
+   "id": 15,
+   "n": 14,
+   "char": "春",
+   "kind": "glyph",
+   "stem": "14_春",
+   "arrival": "arrival/14_春.png",
+   "paths": "paths/14_春.json",
+   "density": "../t01/density/14_春.png",
+   "duration": 0.6507,
+   "strokes": 6,
+   "size": [
+    324,
+    540
+   ],
+   "cropBox": [
+    1354,
+    378,
+    81,
+    135
+   ],
+   "bbox": [
+    1366,
+    390,
+    57,
+    111
+   ],
+   "centroid": [
+    1391.31,
+    454.34
+   ],
+   "col": 4,
+   "axisDx": -1.67,
+   "advance": 138
+  },
+  {
+   "id": 16,
+   "n": 15,
+   "char": "到",
+   "kind": "glyph",
+   "stem": "15_到",
+   "arrival": "arrival/15_到.png",
+   "paths": "paths/15_到.json",
+   "density": "../t01/density/15_到.png",
+   "duration": 0.4566,
+   "strokes": 4,
+   "size": [
+    336,
+    480
+   ],
+   "cropBox": [
+    1352,
+    516,
+    84,
+    120
+   ],
+   "bbox": [
+    1364,
+    528,
+    60,
+    96
+   ],
+   "centroid": [
+    1393.32,
+    590.61
+   ],
+   "col": 4,
+   "axisDx": 2.5,
+   "advance": 82
+  },
+  {
+   "id": 17,
+   "n": 15,
+   "char": "。",
+   "kind": "punct",
+   "stem": "15_p1",
+   "arrival": "arrival/15_p1.png",
+   "paths": "paths/15_p1.json",
+   "density": "../t01/density/15_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    156,
+    152
+   ],
+   "cropBox": [
+    1405,
+    598,
+    39,
+    38
+   ],
+   "bbox": [
+    1417,
+    610,
+    15,
+    17
+   ],
+   "centroid": [
+    1423.08,
+    619.13
+   ],
+   "col": 4,
+   "axisDx": 32.71,
+   "advance": null
+  },
+  {
+   "id": 18,
+   "n": 16,
+   "char": "已",
+   "kind": "glyph",
+   "stem": "16_已",
+   "arrival": "arrival/16_已.png",
+   "paths": "paths/16_已.json",
+   "density": "../t01/density/16_已.png",
+   "duration": 0.3,
+   "strokes": 1,
+   "size": [
+    164,
+    192
+   ],
+   "cropBox": [
+    1275,
+    15,
+    41,
+    48
+   ],
+   "bbox": [
+    1287,
+    27,
+    17,
+    24
+   ],
+   "centroid": [
+    1296.61,
+    37.85
+   ],
+   "col": 5,
+   "axisDx": -0.17,
+   "advance": 31
+  },
+  {
+   "id": 19,
+   "n": 17,
+   "char": "是",
+   "kind": "glyph",
+   "stem": "17_是",
+   "arrival": "arrival/17_是.png",
+   "paths": "paths/17_是.json",
+   "density": "../t01/density/17_是.png",
+   "duration": 0.4753,
+   "strokes": 2,
+   "size": [
+    364,
+    700
+   ],
+   "cropBox": [
+    1259,
+    46,
+    91,
+    175
+   ],
+   "bbox": [
+    1271,
+    58,
+    73,
+    151
+   ],
+   "centroid": [
+    1300.82,
+    124.88
+   ],
+   "col": 5,
+   "axisDx": 5.3,
+   "advance": 169
+  },
+  {
+   "id": 20,
+   "n": 18,
+   "char": "悬",
+   "kind": "glyph",
+   "stem": "18_悬",
+   "arrival": "arrival/18_悬.png",
+   "paths": "paths/18_悬.json",
+   "density": "../t01/density/18_悬.png",
+   "duration": 0.75,
+   "strokes": 5,
+   "size": [
+    528,
+    640
+   ],
+   "cropBox": [
+    1218,
+    215,
+    132,
+    160
+   ],
+   "bbox": [
+    1230,
+    227,
+    113,
+    136
+   ],
+   "centroid": [
+    1285.98,
+    298.6
+   ],
+   "col": 5,
+   "axisDx": -7.02,
+   "advance": 123
+  },
+  {
+   "id": 21,
+   "n": 19,
+   "char": "崖",
+   "kind": "glyph",
+   "stem": "19_崖",
+   "arrival": "arrival/19_崖.png",
+   "paths": "paths/19_崖.json",
+   "density": "../t01/density/19_崖.png",
+   "duration": 0.75,
+   "strokes": 6,
+   "size": [
+    380,
+    580
+   ],
+   "cropBox": [
+    1247,
+    338,
+    95,
+    145
+   ],
+   "bbox": [
+    1259,
+    350,
+    71,
+    121
+   ],
+   "centroid": [
+    1288.14,
+    414.07
+   ],
+   "col": 5,
+   "axisDx": -3.19,
+   "advance": 122
+  },
+  {
+   "id": 22,
+   "n": 20,
+   "char": "百",
+   "kind": "glyph",
+   "stem": "20_百",
+   "arrival": "arrival/20_百.png",
+   "paths": "paths/20_百.json",
+   "density": "../t01/density/20_百.png",
+   "duration": 0.3,
+   "strokes": 2,
+   "size": [
+    200,
+    292
+   ],
+   "cropBox": [
+    1268,
+    460,
+    50,
+    73
+   ],
+   "bbox": [
+    1280,
+    472,
+    26,
+    49
+   ],
+   "centroid": [
+    1294.29,
+    495.56
+   ],
+   "col": 5,
+   "axisDx": 4.15,
+   "advance": 48
+  },
+  {
+   "id": 23,
+   "n": 21,
+   "char": "丈",
+   "kind": "glyph",
+   "stem": "21_丈",
+   "arrival": "arrival/21_丈.png",
+   "paths": "paths/21_丈.json",
+   "density": "../t01/density/21_丈.png",
+   "duration": 0.3582,
+   "strokes": 3,
+   "size": [
+    392,
+    352
+   ],
+   "cropBox": [
+    1244,
+    508,
+    98,
+    88
+   ],
+   "bbox": [
+    1256,
+    520,
+    74,
+    64
+   ],
+   "centroid": [
+    1286.51,
+    554.87
+   ],
+   "col": 5,
+   "axisDx": -2.78,
+   "advance": 58
+  },
+  {
+   "id": 24,
+   "n": 22,
+   "char": "冰",
+   "kind": "glyph",
+   "stem": "22_冰",
+   "arrival": "arrival/22_冰.png",
+   "paths": "paths/22_冰.json",
+   "density": "../t01/density/22_冰.png",
+   "duration": 0.5283,
+   "strokes": 6,
+   "size": [
+    304,
+    260
+   ],
+   "cropBox": [
+    1249,
+    566,
+    76,
+    65
+   ],
+   "bbox": [
+    1261,
+    578,
+    52,
+    48
+   ],
+   "centroid": [
+    1292.26,
+    606.05
+   ],
+   "col": 5,
+   "axisDx": 3.71,
+   "advance": 36
+  },
+  {
+   "id": 25,
+   "n": 22,
+   "char": "，",
+   "kind": "punct",
+   "stem": "22_p1",
+   "arrival": "arrival/22_p1.png",
+   "paths": "paths/22_p1.json",
+   "density": "../t01/density/22_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    128,
+    116
+   ],
+   "cropBox": [
+    1306,
+    602,
+    32,
+    29
+   ],
+   "bbox": [
+    1318,
+    614,
+    8,
+    15
+   ],
+   "centroid": [
+    1322.51,
+    620.61
+   ],
+   "col": 5,
+   "axisDx": 34.18,
+   "advance": null
+  },
+  {
+   "id": 26,
+   "n": 23,
+   "char": "犹",
+   "kind": "glyph",
+   "stem": "23_犹",
+   "arrival": "arrival/23_犹.png",
+   "paths": "paths/23_犹.json",
+   "density": "../t01/density/23_犹.png",
+   "duration": 0.75,
+   "strokes": 7,
+   "size": [
+    548,
+    652
+   ],
+   "cropBox": [
+    1139,
+    0,
+    137,
+    163
+   ],
+   "bbox": [
+    1151,
+    9,
+    113,
+    142
+   ],
+   "centroid": [
+    1204.21,
+    86.36
+   ],
+   "col": 6,
+   "axisDx": -3.49,
+   "advance": 172
+  },
+  {
+   "id": 27,
+   "n": 24,
+   "char": "有",
+   "kind": "glyph",
+   "stem": "24_有",
+   "arrival": "arrival/24_有.png",
+   "paths": "paths/24_有.json",
+   "density": "../t01/density/24_有.png",
+   "duration": 0.3276,
+   "strokes": 3,
+   "size": [
+    236,
+    432
+   ],
+   "cropBox": [
+    1182,
+    169,
+    59,
+    108
+   ],
+   "bbox": [
+    1194,
+    181,
+    35,
+    84
+   ],
+   "centroid": [
+    1207.83,
+    229.59
+   ],
+   "col": 6,
+   "axisDx": 3.55,
+   "advance": 89
+  },
+  {
+   "id": 28,
+   "n": 25,
+   "char": "花",
+   "kind": "glyph",
+   "stem": "25_花",
+   "arrival": "arrival/25_花.png",
+   "paths": "paths/25_花.json",
+   "density": "../t01/density/25_花.png",
+   "duration": 0.6272,
+   "strokes": 4,
+   "size": [
+    436,
+    612
+   ],
+   "cropBox": [
+    1152,
+    258,
+    109,
+    153
+   ],
+   "bbox": [
+    1164,
+    270,
+    85,
+    129
+   ],
+   "centroid": [
+    1205.47,
+    349.79
+   ],
+   "col": 6,
+   "axisDx": 4.08,
+   "advance": 129
+  },
+  {
+   "id": 29,
+   "n": 26,
+   "char": "枝",
+   "kind": "glyph",
+   "stem": "26_枝",
+   "arrival": "arrival/26_枝.png",
+   "paths": "paths/26_枝.json",
+   "density": "../t01/density/26_枝.png",
+   "duration": 0.7414,
+   "strokes": 4,
+   "size": [
+    484,
+    636
+   ],
+   "cropBox": [
+    1135,
+    387,
+    121,
+    159
+   ],
+   "bbox": [
+    1147,
+    399,
+    97,
+    135
+   ],
+   "centroid": [
+    1194.1,
+    474.06
+   ],
+   "col": 6,
+   "axisDx": -4.32,
+   "advance": 139
+  },
+  {
+   "id": 30,
+   "n": 27,
+   "char": "俏",
+   "kind": "glyph",
+   "stem": "27_俏",
+   "arrival": "arrival/27_俏.png",
+   "paths": "paths/27_俏.json",
+   "density": "../t01/density/27_俏.png",
+   "duration": 0.7298,
+   "strokes": 6,
+   "size": [
+    404,
+    420
+   ],
+   "cropBox": [
+    1138,
+    526,
+    101,
+    105
+   ],
+   "bbox": [
+    1150,
+    538,
+    77,
+    90
+   ],
+   "centroid": [
+    1195.9,
+    587.1
+   ],
+   "col": 6,
+   "axisDx": 0.19,
+   "advance": 70
+  },
+  {
+   "id": 31,
+   "n": 27,
+   "char": "。",
+   "kind": "punct",
+   "stem": "27_p1",
+   "arrival": "arrival/27_p1.png",
+   "paths": "paths/27_p1.json",
+   "density": "../t01/density/27_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    152,
+    140
+   ],
+   "cropBox": [
+    1216,
+    596,
+    38,
+    35
+   ],
+   "bbox": [
+    1228,
+    608,
+    14,
+    15
+   ],
+   "centroid": [
+    1234.42,
+    614.65
+   ],
+   "col": 6,
+   "axisDx": 39.37,
+   "advance": null
+  },
+  {
+   "id": 32,
+   "n": 28,
+   "char": "俏",
+   "kind": "glyph",
+   "stem": "28_俏",
+   "arrival": "arrival/28_俏.png",
+   "paths": "paths/28_俏.json",
+   "density": "../t01/density/28_俏.png",
+   "duration": 0.75,
+   "strokes": 5,
+   "size": [
+    576,
+    864
+   ],
+   "cropBox": [
+    1018,
+    95,
+    144,
+    216
+   ],
+   "bbox": [
+    1030,
+    107,
+    120,
+    192
+   ],
+   "centroid": [
+    1098.92,
+    210.13
+   ],
+   "col": 7,
+   "axisDx": -1.63,
+   "advance": 193
+  },
+  {
+   "id": 33,
+   "n": 29,
+   "char": "也",
+   "kind": "glyph",
+   "stem": "29_也",
+   "arrival": "arrival/29_也.png",
+   "paths": "paths/29_也.json",
+   "density": "../t01/density/29_也.png",
+   "duration": 0.3326,
+   "strokes": 3,
+   "size": [
+    304,
+    296
+   ],
+   "cropBox": [
+    1069,
+    288,
+    76,
+    74
+   ],
+   "bbox": [
+    1081,
+    300,
+    52,
+    50
+   ],
+   "centroid": [
+    1105.48,
+    325.06
+   ],
+   "col": 7,
+   "axisDx": 2.14,
+   "advance": 60
+  },
+  {
+   "id": 34,
+   "n": 30,
+   "char": "不",
+   "kind": "glyph",
+   "stem": "30_不",
+   "arrival": "arrival/30_不.png",
+   "paths": "paths/30_不.json",
+   "density": "../t01/density/30_不.png",
+   "duration": 0.3202,
+   "strokes": 4,
+   "size": [
+    332,
+    308
+   ],
+   "cropBox": [
+    1061,
+    348,
+    83,
+    77
+   ],
+   "bbox": [
+    1073,
+    360,
+    59,
+    53
+   ],
+   "centroid": [
+    1101.34,
+    387.39
+   ],
+   "col": 7,
+   "axisDx": -3.51,
+   "advance": 52
+  },
+  {
+   "id": 35,
+   "n": 31,
+   "char": "争",
+   "kind": "glyph",
+   "stem": "31_争",
+   "arrival": "arrival/31_争.png",
+   "paths": "paths/31_争.json",
+   "density": "../t01/density/31_争.png",
+   "duration": 0.4627,
+   "strokes": 4,
+   "size": [
+    312,
+    564
+   ],
+   "cropBox": [
+    1067,
+    400,
+    78,
+    141
+   ],
+   "bbox": [
+    1079,
+    412,
+    54,
+    117
+   ],
+   "centroid": [
+    1113.07,
+    467.84
+   ],
+   "col": 7,
+   "axisDx": 6.27,
+   "advance": 127
+  },
+  {
+   "id": 36,
+   "n": 32,
+   "char": "春",
+   "kind": "glyph",
+   "stem": "32_春",
+   "arrival": "arrival/32_春.png",
+   "paths": "paths/32_春.json",
+   "density": "../t01/density/32_春.png",
+   "duration": 0.42,
+   "strokes": 3,
+   "size": [
+    332,
+    416
+   ],
+   "cropBox": [
+    1068,
+    527,
+    83,
+    104
+   ],
+   "bbox": [
+    1080,
+    539,
+    59,
+    84
+   ],
+   "centroid": [
+    1106.5,
+    589.72
+   ],
+   "col": 7,
+   "axisDx": -3.26,
+   "advance": 74
+  },
+  {
+   "id": 37,
+   "n": 32,
+   "char": "，",
+   "kind": "punct",
+   "stem": "32_p1",
+   "arrival": "arrival/32_p1.png",
+   "paths": "paths/32_p1.json",
+   "density": "../t01/density/32_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    136,
+    120
+   ],
+   "cropBox": [
+    1129,
+    601,
+    34,
+    30
+   ],
+   "bbox": [
+    1141,
+    613,
+    10,
+    14
+   ],
+   "centroid": [
+    1145.99,
+    618.37
+   ],
+   "col": 7,
+   "axisDx": 35.53,
+   "advance": null
+  },
+  {
+   "id": 38,
+   "n": 33,
+   "char": "只",
+   "kind": "glyph",
+   "stem": "33_只",
+   "arrival": "arrival/33_只.png",
+   "paths": "paths/33_只.json",
+   "density": "../t01/density/33_只.png",
+   "duration": 0.4985,
+   "strokes": 4,
+   "size": [
+    504,
+    520
+   ],
+   "cropBox": [
+    916,
+    14,
+    126,
+    130
+   ],
+   "bbox": [
+    928,
+    26,
+    102,
+    106
+   ],
+   "centroid": [
+    973.81,
+    72.94
+   ],
+   "col": 8,
+   "axisDx": 1.44,
+   "advance": 101
+  },
+  {
+   "id": 39,
+   "n": 34,
+   "char": "把",
+   "kind": "glyph",
+   "stem": "34_把",
+   "arrival": "arrival/34_把.png",
+   "paths": "paths/34_把.json",
+   "density": "../t01/density/34_把.png",
+   "duration": 0.75,
+   "strokes": 5,
+   "size": [
+    556,
+    648
+   ],
+   "cropBox": [
+    900,
+    115,
+    139,
+    162
+   ],
+   "bbox": [
+    910,
+    127,
+    117,
+    138
+   ],
+   "centroid": [
+    973.06,
+    198.06
+   ],
+   "col": 8,
+   "axisDx": -3.25,
+   "advance": 129
+  },
+  {
+   "id": 40,
+   "n": 35,
+   "char": "春",
+   "kind": "glyph",
+   "stem": "35_春",
+   "arrival": "arrival/35_春.png",
+   "paths": "paths/35_春.json",
+   "density": "../t01/density/35_春.png",
+   "duration": 0.4528,
+   "strokes": 3,
+   "size": [
+    376,
+    596
+   ],
+   "cropBox": [
+    930,
+    244,
+    94,
+    149
+   ],
+   "bbox": [
+    942,
+    256,
+    70,
+    125
+   ],
+   "centroid": [
+    982.69,
+    332.63
+   ],
+   "col": 8,
+   "axisDx": 2.14,
+   "advance": 134
+  },
+  {
+   "id": 41,
+   "n": 36,
+   "char": "来",
+   "kind": "glyph",
+   "stem": "36_来",
+   "arrival": "arrival/36_来.png",
+   "paths": "paths/36_来.json",
+   "density": "../t01/density/36_来.png",
+   "duration": 0.6286,
+   "strokes": 3,
+   "size": [
+    440,
+    976
+   ],
+   "cropBox": [
+    945,
+    378,
+    110,
+    244
+   ],
+   "bbox": [
+    957,
+    390,
+    86,
+    220
+   ],
+   "centroid": [
+    985.89,
+    513.13
+   ],
+   "col": 8,
+   "axisDx": -0.34,
+   "advance": null
+  },
+  {
+   "id": 42,
+   "n": 37,
+   "char": "报",
+   "kind": "glyph",
+   "stem": "37_报",
+   "arrival": "arrival/37_报.png",
+   "paths": "paths/37_报.json",
+   "density": "../t01/density/37_报.png",
+   "duration": 0.75,
+   "strokes": 7,
+   "size": [
+    660,
+    1192
+   ],
+   "cropBox": [
+    726,
+    0,
+    165,
+    298
+   ],
+   "bbox": [
+    738,
+    11,
+    141,
+    275
+   ],
+   "centroid": [
+    806.44,
+    155.81
+   ],
+   "col": 9,
+   "axisDx": -1.56,
+   "advance": 256
+  },
+  {
+   "id": 43,
+   "n": 37,
+   "char": "。",
+   "kind": "punct",
+   "stem": "37_p1",
+   "arrival": "arrival/37_p1.png",
+   "paths": "paths/37_p1.json",
+   "density": "../t01/density/37_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    148,
+    148
+   ],
+   "cropBox": [
+    852,
+    255,
+    37,
+    37
+   ],
+   "bbox": [
+    864,
+    267,
+    13,
+    13
+   ],
+   "centroid": [
+    869.57,
+    273.79
+   ],
+   "col": 9,
+   "axisDx": 52.16,
+   "advance": 26
+  },
+  {
+   "id": 44,
+   "n": 38,
+   "char": "待",
+   "kind": "glyph",
+   "stem": "38_待",
+   "arrival": "arrival/38_待.png",
+   "paths": "paths/38_待.json",
+   "density": "../t01/density/38_待.png",
+   "duration": 0.4766,
+   "strokes": 3,
+   "size": [
+    336,
+    416
+   ],
+   "cropBox": [
+    786,
+    281,
+    84,
+    104
+   ],
+   "bbox": [
+    798,
+    293,
+    60,
+    80
+   ],
+   "centroid": [
+    829.57,
+    336.91
+   ],
+   "col": 9,
+   "axisDx": 7.12,
+   "advance": 79
+  },
+  {
+   "id": 45,
+   "n": 39,
+   "char": "到",
+   "kind": "glyph",
+   "stem": "39_到",
+   "arrival": "arrival/39_到.png",
+   "paths": "paths/39_到.json",
+   "density": "../t01/density/39_到.png",
+   "duration": 0.3558,
+   "strokes": 4,
+   "size": [
+    300,
+    396
+   ],
+   "cropBox": [
+    791,
+    360,
+    75,
+    99
+   ],
+   "bbox": [
+    803,
+    372,
+    51,
+    75
+   ],
+   "centroid": [
+    823.52,
+    414.84
+   ],
+   "col": 9,
+   "axisDx": -5.15,
+   "advance": 88
+  },
+  {
+   "id": 46,
+   "n": 40,
+   "char": "山",
+   "kind": "glyph",
+   "stem": "40_山",
+   "arrival": "arrival/40_山.png",
+   "paths": "paths/40_山.json",
+   "density": "../t01/density/40_山.png",
+   "duration": 0.3,
+   "strokes": 2,
+   "size": [
+    376,
+    324
+   ],
+   "cropBox": [
+    788,
+    448,
+    94,
+    81
+   ],
+   "bbox": [
+    800,
+    460,
+    70,
+    57
+   ],
+   "centroid": [
+    832.53,
+    494.95
+   ],
+   "col": 9,
+   "axisDx": -2.54,
+   "advance": 57
+  },
+  {
+   "id": 47,
+   "n": 41,
+   "char": "花",
+   "kind": "glyph",
+   "stem": "41_花",
+   "arrival": "arrival/41_花.png",
+   "paths": "paths/41_花.json",
+   "density": "../t01/density/41_花.png",
+   "duration": 0.6101,
+   "strokes": 4,
+   "size": [
+    388,
+    500
+   ],
+   "cropBox": [
+    799,
+    505,
+    97,
+    125
+   ],
+   "bbox": [
+    811,
+    517,
+    73,
+    102
+   ],
+   "centroid": [
+    844.09,
+    581.29
+   ],
+   "col": 9,
+   "axisDx": 2.13,
+   "advance": null
+  },
+  {
+   "id": 48,
+   "n": 42,
+   "char": "烂",
+   "kind": "glyph",
+   "stem": "42_烂",
+   "arrival": "arrival/42_烂.png",
+   "paths": "paths/42_烂.json",
+   "density": "../t01/density/42_烂.png",
+   "duration": 0.75,
+   "strokes": 9,
+   "size": [
+    404,
+    660
+   ],
+   "cropBox": [
+    653,
+    26,
+    101,
+    165
+   ],
+   "bbox": [
+    665,
+    38,
+    77,
+    141
+   ],
+   "centroid": [
+    701.09,
+    107.27
+   ],
+   "col": 10,
+   "axisDx": 1.99,
+   "advance": 172
+  },
+  {
+   "id": 49,
+   "n": 43,
+   "char": "漫",
+   "kind": "glyph",
+   "stem": "43_漫",
+   "arrival": "arrival/43_漫.png",
+   "paths": "paths/43_漫.json",
+   "density": "../t01/density/43_漫.png",
+   "duration": 0.75,
+   "strokes": 6,
+   "size": [
+    680,
+    1100
+   ],
+   "cropBox": [
+    614,
+    198,
+    170,
+    275
+   ],
+   "bbox": [
+    626,
+    210,
+    146,
+    251
+   ],
+   "centroid": [
+    701.76,
+    290.22
+   ],
+   "col": 10,
+   "axisDx": -3.87,
+   "advance": 143
+  },
+  {
+   "id": 50,
+   "n": 44,
+   "char": "时",
+   "kind": "glyph",
+   "stem": "44_时",
+   "arrival": "arrival/44_时.png",
+   "paths": "paths/44_时.json",
+   "density": "../t01/density/44_时.png",
+   "duration": 0.75,
+   "strokes": 3,
+   "size": [
+    824,
+    1156
+   ],
+   "cropBox": [
+    600,
+    341,
+    206,
+    289
+   ],
+   "bbox": [
+    612,
+    353,
+    182,
+    268
+   ],
+   "centroid": [
+    714.44,
+    484.28
+   ],
+   "col": 10,
+   "axisDx": 1.88,
+   "advance": 212
+  },
+  {
+   "id": 51,
+   "n": 44,
+   "char": "，",
+   "kind": "punct",
+   "stem": "44_p1",
+   "arrival": "arrival/44_p1.png",
+   "paths": "paths/44_p1.json",
+   "density": "../t01/density/44_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    156,
+    180
+   ],
+   "cropBox": [
+    770,
+    553,
+    39,
+    45
+   ],
+   "bbox": [
+    782,
+    565,
+    15,
+    21
+   ],
+   "centroid": [
+    790.94,
+    574.62
+   ],
+   "col": 10,
+   "axisDx": 75.15,
+   "advance": null
+  },
+  {
+   "id": 52,
+   "n": 45,
+   "char": "她",
+   "kind": "glyph",
+   "stem": "45_她",
+   "arrival": "arrival/45_她.png",
+   "paths": "paths/45_她.json",
+   "density": "../t01/density/45_她.png",
+   "duration": 0.75,
+   "strokes": 5,
+   "size": [
+    708,
+    692
+   ],
+   "cropBox": [
+    469,
+    10,
+    177,
+    173
+   ],
+   "bbox": [
+    481,
+    22,
+    153,
+    149
+   ],
+   "centroid": [
+    558.41,
+    92.56
+   ],
+   "col": 11,
+   "axisDx": -8.99,
+   "advance": 109
+  },
+  {
+   "id": 53,
+   "n": 46,
+   "char": "在",
+   "kind": "glyph",
+   "stem": "46_在",
+   "arrival": "arrival/46_在.png",
+   "paths": "paths/46_在.json",
+   "density": "../t01/density/46_在.png",
+   "duration": 0.3,
+   "strokes": 1,
+   "size": [
+    252,
+    376
+   ],
+   "cropBox": [
+    544,
+    119,
+    63,
+    94
+   ],
+   "bbox": [
+    556,
+    131,
+    39,
+    70
+   ],
+   "centroid": [
+    579.31,
+    167.89
+   ],
+   "col": 11,
+   "axisDx": 13.45,
+   "advance": 73
+  },
+  {
+   "id": 54,
+   "n": 47,
+   "char": "丛",
+   "kind": "glyph",
+   "stem": "47_丛",
+   "arrival": "arrival/47_丛.png",
+   "paths": "paths/47_丛.json",
+   "density": "../t01/density/47_丛.png",
+   "duration": 0.75,
+   "strokes": 11,
+   "size": [
+    736,
+    1112
+   ],
+   "cropBox": [
+    462,
+    192,
+    184,
+    278
+   ],
+   "bbox": [
+    474,
+    204,
+    160,
+    254
+   ],
+   "centroid": [
+    557.99,
+    327.51
+   ],
+   "col": 11,
+   "axisDx": -4.62,
+   "advance": 247
+  },
+  {
+   "id": 55,
+   "n": 48,
+   "char": "中",
+   "kind": "glyph",
+   "stem": "48_中",
+   "arrival": "arrival/48_中.png",
+   "paths": "paths/48_中.json",
+   "density": "../t01/density/48_中.png",
+   "duration": 0.4456,
+   "strokes": 3,
+   "size": [
+    440,
+    764
+   ],
+   "cropBox": [
+    504,
+    439,
+    110,
+    191
+   ],
+   "bbox": [
+    516,
+    451,
+    86,
+    173
+   ],
+   "centroid": [
+    558.73,
+    526.48
+   ],
+   "col": 11,
+   "axisDx": 0.17,
+   "advance": null
+  },
+  {
+   "id": 56,
+   "n": 49,
+   "char": "笑",
+   "kind": "glyph",
+   "stem": "49_笑",
+   "arrival": "arrival/49_笑.png",
+   "paths": "paths/49_笑.json",
+   "density": "../t01/density/49_笑.png",
+   "duration": 0.5596,
+   "strokes": 3,
+   "size": [
+    432,
+    748
+   ],
+   "cropBox": [
+    329,
+    1,
+    108,
+    187
+   ],
+   "bbox": [
+    341,
+    13,
+    84,
+    163
+   ],
+   "centroid": [
+    382.9,
+    98.91
+   ],
+   "col": 12,
+   "axisDx": 0.0,
+   "advance": 180
+  },
+  {
+   "id": 57,
+   "n": 49,
+   "char": "。",
+   "kind": "punct",
+   "stem": "49_p1",
+   "arrival": "arrival/49_p1.png",
+   "paths": "paths/49_p1.json",
+   "density": "../t01/density/49_p1.png",
+   "duration": 0.1,
+   "strokes": 1,
+   "size": [
+    164,
+    168
+   ],
+   "cropBox": [
+    402,
+    181,
+    41,
+    42
+   ],
+   "bbox": [
+    414,
+    193,
+    17,
+    18
+   ],
+   "centroid": [
+    420.95,
+    201.8
+   ],
+   "col": 12,
+   "axisDx": 38.05,
+   "advance": null
+  },
+  {
+   "id": 58,
+   "n": 50,
+   "char": "一",
+   "kind": "glyph",
+   "stem": "50_一",
+   "arrival": "arrival/50_一.png",
+   "paths": "paths/50_一.json",
+   "density": "../t01/density/50_一.png",
+   "duration": 0.3,
+   "strokes": 1,
+   "size": [
+    164,
+    136
+   ],
+   "cropBox": [
+    386,
+    262,
+    41,
+    34
+   ],
+   "bbox": [
+    398,
+    274,
+    17,
+    10
+   ],
+   "centroid": [
+    407.51,
+    278.17
+   ],
+   "col": 13,
+   "axisDx": -0.15,
+   "advance": 11
+  },
+  {
+   "id": 59,
+   "n": 51,
+   "char": "九",
+   "kind": "glyph",
+   "stem": "51_九",
+   "arrival": "arrival/51_九.png",
+   "paths": "paths/51_九.json",
+   "density": "../t01/density/51_九.png",
+   "duration": 0.3,
+   "strokes": 2,
+   "size": [
+    176,
+    184
+   ],
+   "cropBox": [
+    389,
+    273,
+    44,
+    46
+   ],
+   "bbox": [
+    401,
+    285,
+    20,
+    22
+   ],
+   "centroid": [
+    411.11,
+    294.6
+   ],
+   "col": 13,
+   "axisDx": 3.61,
+   "advance": 17
+  },
+  {
+   "id": 60,
+   "n": 52,
+   "char": "六",
+   "kind": "glyph",
+   "stem": "52_六",
+   "arrival": "arrival/52_六.png",
+   "paths": "paths/52_六.json",
+   "density": "../t01/density/52_六.png",
+   "duration": 0.3,
+   "strokes": 3,
+   "size": [
+    192,
+    228
+   ],
+   "cropBox": [
+    380,
+    290,
+    48,
+    57
+   ],
+   "bbox": [
+    392,
+    302,
+    24,
+    33
+   ],
+   "centroid": [
+    404.39,
+    319.26
+   ],
+   "col": 13,
+   "axisDx": -2.88,
+   "advance": 36
+  },
+  {
+   "id": 61,
+   "n": 53,
+   "char": "二",
+   "kind": "glyph",
+   "stem": "53_二",
+   "arrival": "arrival/53_二.png",
+   "paths": "paths/53_二.json",
+   "density": "../t01/density/53_二.png",
+   "duration": 0.3,
+   "strokes": 2,
+   "size": [
+    168,
+    172
+   ],
+   "cropBox": [
+    385,
+    326,
+    42,
+    43
+   ],
+   "bbox": [
+    397,
+    338,
+    18,
+    19
+   ],
+   "centroid": [
+    406.4,
+    347.54
+   ],
+   "col": 13,
+   "axisDx": -0.61,
+   "advance": 27
+  },
+  {
+   "id": 62,
+   "n": 54,
+   "char": "年",
+   "kind": "glyph",
+   "stem": "54_年",
+   "arrival": "arrival/54_年.png",
+   "paths": "paths/54_年.json",
+   "density": "../t01/density/54_年.png",
+   "duration": 0.3,
+   "strokes": 2,
+   "size": [
+    180,
+    380
+   ],
+   "cropBox": [
+    381,
+    353,
+    45,
+    95
+   ],
+   "bbox": [
+    393,
+    365,
+    21,
+    71
+   ],
+   "centroid": [
+    405.9,
+    402.1
+   ],
+   "col": 13,
+   "axisDx": -0.59,
+   "advance": 84
+  },
+  {
+   "id": 63,
+   "n": 55,
+   "char": "一",
+   "kind": "glyph",
+   "stem": "55_一",
+   "arrival": "arrival/55_一.png",
+   "paths": "paths/55_一.json",
+   "density": "../t01/density/55_一.png",
+   "duration": 0.3,
+   "strokes": 1,
+   "size": [
+    192,
+    156
+   ],
+   "cropBox": [
+    379,
+    437,
+    48,
+    39
+   ],
+   "bbox": [
+    391,
+    449,
+    24,
+    15
+   ],
+   "centroid": [
+    404.63,
+    455.82
+   ],
+   "col": 13,
+   "axisDx": -1.35,
+   "advance": 13
+  },
+  {
+   "id": 64,
+   "n": 56,
+   "char": "月",
+   "kind": "glyph",
+   "stem": "56_月",
+   "arrival": "arrival/56_月.png",
+   "paths": "paths/56_月.json",
+   "density": "../t01/density/56_月.png",
+   "duration": 0.3,
+   "strokes": 3,
+   "size": [
+    200,
+    300
+   ],
+   "cropBox": [
+    380,
+    450,
+    50,
+    75
+   ],
+   "bbox": [
+    392,
+    462,
+    26,
+    51
+   ],
+   "centroid": [
+    407.7,
+    491.77
+   ],
+   "col": 13,
+   "axisDx": 2.05,
+   "advance": 56
+  },
+  {
+   "id": 65,
+   "n": 57,
+   "char": "作",
+   "kind": "glyph",
+   "stem": "57_作",
+   "arrival": "arrival/57_作.png",
+   "paths": "paths/57_作.json",
+   "density": "../t01/density/57_作.png",
+   "duration": 0.5,
+   "strokes": 5,
+   "size": [
+    340,
+    388
+   ],
+   "cropBox": [
+    359,
+    506,
+    85,
+    97
+   ],
+   "bbox": [
+    371,
+    518,
+    61,
+    73
+   ],
+   "centroid": [
+    405.02,
+    549.26
+   ],
+   "col": 13,
+   "axisDx": -0.09,
+   "advance": null
+  }
+ ]
+}

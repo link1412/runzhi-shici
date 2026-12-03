@@ -1,0 +1,66 @@
+{
+ "sources": {
+  "1": "mao_yongmei_zydag_1962-01_p1_chinanews_450x636.jpg",
+  "2": "mao_yongmei_zydag_1962-01_p2_chinanews_450x631.jpg",
+  "3": "mao_yongmei_zydag_1962-01_p3_chinanews_450x630.jpg",
+  "4": "mao_yongmei_zydag_1962-01_p4_chinanews_450x629.jpg"
+ },
+ "page_width": 450,
+ "sheet_gap": 0,
+ "sheet": "page k's pixel (x, y) is sheet (x + (4 − k)·(page_width + gap), y)",
+ "watermark": {
+  "model": "out = in·(1 − αw − αb) + 255·αw",
+  "offsets": {
+   "1": 0.0,
+   "2": -3.25,
+   "3": -4.0,
+   "4": -4.75
+  },
+  "pages": {
+   "1": {
+    "size": [
+     450,
+     636
+    ],
+    "offset": 0.0,
+    "footprint_px": 10568,
+    "ink_under_watermark_px": 1868,
+    "ink0": 35.0,
+    "max_alpha_white_on_ink": 0.67
+   },
+   "2": {
+    "size": [
+     450,
+     631
+    ],
+    "offset": -3.25,
+    "footprint_px": 11368,
+    "ink_under_watermark_px": 1616,
+    "ink0": 35.3,
+    "max_alpha_white_on_ink": 0.676
+   },
+   "3": {
+    "size": [
+     450,
+     630
+    ],
+    "offset": -4.0,
+    "footprint_px": 10568,
+    "ink_under_watermark_px": 1508,
+    "ink0": 38.3,
+    "max_alpha_white_on_ink": 0.697
+   },
+   "4": {
+    "size": [
+     450,
+     629
+    ],
+    "offset": -4.75,
+    "footprint_px": 11368,
+    "ink_under_watermark_px": 1240,
+    "ink0": 36.7,
+    "max_alpha_white_on_ink": 0.585
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+# Optional: image preparation, plots and audio mixing; not needed for browser preview.
+numpy
+Pillow
+scipy
+scikit-image
+soundfile
+matplotlib

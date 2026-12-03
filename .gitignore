@@ -1,0 +1,22 @@
+node_modules/
+dist/
+out/
+.venv/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.env
+.env.*
+
+# media kept locally, not in git (recordings and music under third-party rights, research scans, raw sources)
+films/*/assets/audio/*.wav
+films/*/assets/audio/src/
+films/*/assets/refs/
+films/*/assets/calligraphy/raw/
+
+# local working notes, task briefs and scripts tied to one particular render machine
+films/*/docs/PROGRESS.md
+films/*/docs/HANDOFF.md
+films/*/docs/tasks/
+films/busuanzi-yongmei/scripts/*.sh

@@ -1,0 +1,20 @@
+{
+  "name": "@runzhi/busuanzi-yongmei",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "卜算子·咏梅（1961）",
+  "runzhi": {
+    "id": "yongmei",
+    "title": "卜算子·咏梅",
+    "year": 1961,
+    "status": "released"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@runzhi/engine": "workspace:*"
+  }
+}

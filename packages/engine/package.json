@@ -1,0 +1,10 @@
+{
+  "name": "@runzhi/engine",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "水墨引擎：WebGPU 渲染、宣纸与墨、毛笔、颜料与视觉、书法、导出（各片共用）",
+  "exports": {
+    "./*": "./src/*.ts"
+  }
+}

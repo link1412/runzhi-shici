@@ -1,0 +1,847 @@
+{
+ "version": 1,
+ "audio": "assets/yongmei/audio/fangming_yongmei_mp3_48k.wav",
+ "duration": 84.0882,
+ "method": "demucs-htdemucs vocals + torchaudio MMS_FA (pinyin, star tokens) + envelope onset refinement",
+ "chars": [
+  {
+   "ch": "卜",
+   "i": 0,
+   "line": 0,
+   "col": 0,
+   "py": "bu",
+   "start_raw": 1.3401,
+   "start": 1.34,
+   "end": 1.4201,
+   "conf": 0.988
+  },
+  {
+   "ch": "算",
+   "i": 1,
+   "line": 0,
+   "col": 1,
+   "py": "suan",
+   "start_raw": 1.6402,
+   "start": 1.69,
+   "end": 1.9002,
+   "conf": 0.797
+  },
+  {
+   "ch": "子",
+   "i": 2,
+   "line": 0,
+   "col": 2,
+   "py": "zi",
+   "start_raw": 2.0002,
+   "start": 1.99,
+   "end": 2.1402,
+   "conf": 0.985
+  },
+  {
+   "ch": "咏",
+   "i": 3,
+   "line": 1,
+   "col": 0,
+   "py": "yong",
+   "start_raw": 2.8203,
+   "start": 2.785,
+   "end": 3.1003,
+   "conf": 0.963
+  },
+  {
+   "ch": "梅",
+   "i": 4,
+   "line": 1,
+   "col": 1,
+   "py": "mei",
+   "start_raw": 3.2203,
+   "start": 3.255,
+   "end": 3.5003,
+   "conf": 0.991
+  },
+  {
+   "ch": "一",
+   "i": 5,
+   "line": 2,
+   "col": 0,
+   "py": "yi",
+   "start_raw": 4.2804,
+   "start": 4.26,
+   "end": 4.3804,
+   "conf": 0.004
+  },
+  {
+   "ch": "九",
+   "i": 6,
+   "line": 2,
+   "col": 1,
+   "py": "jiu",
+   "start_raw": 4.5004,
+   "start": 4.515,
+   "end": 4.6805,
+   "conf": 0.005
+  },
+  {
+   "ch": "六",
+   "i": 7,
+   "line": 2,
+   "col": 2,
+   "py": "liu",
+   "start_raw": 4.7405,
+   "start": 4.75,
+   "end": 4.9005,
+   "conf": 0.004
+  },
+  {
+   "ch": "一",
+   "i": 8,
+   "line": 2,
+   "col": 3,
+   "py": "yi",
+   "start_raw": 4.9805,
+   "start": 4.99,
+   "end": 5.0605,
+   "conf": 0.01
+  },
+  {
+   "ch": "年",
+   "i": 9,
+   "line": 2,
+   "col": 4,
+   "py": "nian",
+   "start_raw": 5.2005,
+   "start": 5.165,
+   "end": 5.5405,
+   "conf": 0.719
+  },
+  {
+   "ch": "十",
+   "i": 10,
+   "line": 2,
+   "col": 5,
+   "py": "shi",
+   "start_raw": 5.7606,
+   "start": 5.735,
+   "end": 5.8806,
+   "conf": 0.092
+  },
+  {
+   "ch": "二",
+   "i": 11,
+   "line": 2,
+   "col": 6,
+   "py": "er",
+   "start_raw": 6.1806,
+   "start": 6.24,
+   "end": 6.2606,
+   "conf": 0.039
+  },
+  {
+   "ch": "月",
+   "i": 12,
+   "line": 2,
+   "col": 7,
+   "py": "yue",
+   "start_raw": 6.3406,
+   "start": 6.34,
+   "end": 6.4806,
+   "conf": 0.854
+  },
+  {
+   "ch": "读",
+   "i": 13,
+   "line": 3,
+   "col": 0,
+   "py": "du",
+   "start_raw": 8.3208,
+   "start": 8.33,
+   "end": 8.4408,
+   "conf": 0.974
+  },
+  {
+   "ch": "陆",
+   "i": 14,
+   "line": 3,
+   "col": 1,
+   "py": "lu",
+   "start_raw": 8.8409,
+   "start": 8.865,
+   "end": 8.9609,
+   "conf": 0.984
+  },
+  {
+   "ch": "游",
+   "i": 15,
+   "line": 3,
+   "col": 2,
+   "py": "you",
+   "start_raw": 9.1609,
+   "start": 9.17,
+   "end": 9.4209,
+   "conf": 0.928
+  },
+  {
+   "ch": "咏",
+   "i": 16,
+   "line": 3,
+   "col": 3,
+   "py": "yong",
+   "start_raw": 9.5809,
+   "start": 9.595,
+   "end": 9.801,
+   "conf": 0.99
+  },
+  {
+   "ch": "梅",
+   "i": 17,
+   "line": 3,
+   "col": 4,
+   "py": "mei",
+   "start_raw": 9.881,
+   "start": 9.915,
+   "end": 10.081,
+   "conf": 0.99
+  },
+  {
+   "ch": "词",
+   "i": 18,
+   "line": 3,
+   "col": 5,
+   "py": "ci",
+   "start_raw": 10.181,
+   "start": 10.165,
+   "end": 10.381,
+   "conf": 0.986
+  },
+  {
+   "ch": "反",
+   "i": 19,
+   "line": 4,
+   "col": 0,
+   "py": "fan",
+   "start_raw": 11.3811,
+   "start": 11.335,
+   "end": 11.7611,
+   "conf": 0.951
+  },
+  {
+   "ch": "其",
+   "i": 20,
+   "line": 4,
+   "col": 1,
+   "py": "qi",
+   "start_raw": 11.9012,
+   "start": 11.885,
+   "end": 12.0812,
+   "conf": 0.933
+  },
+  {
+   "ch": "意",
+   "i": 21,
+   "line": 4,
+   "col": 2,
+   "py": "yi",
+   "start_raw": 12.2812,
+   "start": 12.3,
+   "end": 12.4012,
+   "conf": 0.832
+  },
+  {
+   "ch": "而",
+   "i": 22,
+   "line": 4,
+   "col": 3,
+   "py": "er",
+   "start_raw": 12.9413,
+   "start": 12.88,
+   "end": 13.0613,
+   "conf": 0.913
+  },
+  {
+   "ch": "用",
+   "i": 23,
+   "line": 4,
+   "col": 4,
+   "py": "yong",
+   "start_raw": 13.2013,
+   "start": 13.225,
+   "end": 13.4413,
+   "conf": 0.979
+  },
+  {
+   "ch": "之",
+   "i": 24,
+   "line": 4,
+   "col": 5,
+   "py": "zhi",
+   "start_raw": 13.5813,
+   "start": 13.58,
+   "end": 13.7013,
+   "conf": 0.986
+  },
+  {
+   "ch": "风",
+   "i": 25,
+   "line": 5,
+   "col": 0,
+   "py": "feng",
+   "start_raw": 28.4428,
+   "start": 28.5,
+   "end": 28.8228,
+   "conf": 0.897
+  },
+  {
+   "ch": "雨",
+   "i": 26,
+   "line": 5,
+   "col": 1,
+   "py": "yu",
+   "start_raw": 28.9628,
+   "start": 28.985,
+   "end": 29.1228,
+   "conf": 0.935
+  },
+  {
+   "ch": "送",
+   "i": 27,
+   "line": 5,
+   "col": 2,
+   "py": "song",
+   "start_raw": 29.6829,
+   "start": 29.735,
+   "end": 30.0029,
+   "conf": 0.719
+  },
+  {
+   "ch": "春",
+   "i": 28,
+   "line": 5,
+   "col": 3,
+   "py": "chun",
+   "start_raw": 30.1229,
+   "start": 30.13,
+   "end": 30.423,
+   "conf": 0.958
+  },
+  {
+   "ch": "归",
+   "i": 29,
+   "line": 5,
+   "col": 4,
+   "py": "gui",
+   "start_raw": 30.563,
+   "start": 30.565,
+   "end": 30.923,
+   "conf": 0.985
+  },
+  {
+   "ch": "飞",
+   "i": 30,
+   "line": 6,
+   "col": 0,
+   "py": "fei",
+   "start_raw": 32.4632,
+   "start": 32.495,
+   "end": 32.7432,
+   "conf": 0.586
+  },
+  {
+   "ch": "雪",
+   "i": 31,
+   "line": 6,
+   "col": 1,
+   "py": "xue",
+   "start_raw": 33.0432,
+   "start": 33.05,
+   "end": 33.2832,
+   "conf": 0.983
+  },
+  {
+   "ch": "迎",
+   "i": 32,
+   "line": 6,
+   "col": 2,
+   "py": "ying",
+   "start_raw": 33.9233,
+   "start": 33.91,
+   "end": 34.4234,
+   "conf": 0.865
+  },
+  {
+   "ch": "春",
+   "i": 33,
+   "line": 6,
+   "col": 3,
+   "py": "chun",
+   "start_raw": 34.5434,
+   "start": 34.535,
+   "end": 34.9834,
+   "conf": 0.884
+  },
+  {
+   "ch": "到",
+   "i": 34,
+   "line": 6,
+   "col": 4,
+   "py": "dao",
+   "start_raw": 35.3634,
+   "start": 35.395,
+   "end": 35.6235,
+   "conf": 0.901
+  },
+  {
+   "ch": "已",
+   "i": 35,
+   "line": 7,
+   "col": 0,
+   "py": "yi",
+   "start_raw": 37.5437,
+   "start": 37.505,
+   "end": 37.6237,
+   "conf": 0.953
+  },
+  {
+   "ch": "是",
+   "i": 36,
+   "line": 7,
+   "col": 1,
+   "py": "shi",
+   "start_raw": 37.7837,
+   "start": 37.78,
+   "end": 37.9037,
+   "conf": 0.971
+  },
+  {
+   "ch": "悬",
+   "i": 37,
+   "line": 7,
+   "col": 2,
+   "py": "xuan",
+   "start_raw": 38.0437,
+   "start": 38.045,
+   "end": 38.3037,
+   "conf": 0.975
+  },
+  {
+   "ch": "崖",
+   "i": 38,
+   "line": 7,
+   "col": 3,
+   "py": "ya",
+   "start_raw": 38.4037,
+   "start": 38.43,
+   "end": 38.5438,
+   "conf": 0.91
+  },
+  {
+   "ch": "百",
+   "i": 39,
+   "line": 7,
+   "col": 4,
+   "py": "bai",
+   "start_raw": 39.1238,
+   "start": 39.135,
+   "end": 39.4438,
+   "conf": 0.276
+  },
+  {
+   "ch": "丈",
+   "i": 40,
+   "line": 7,
+   "col": 5,
+   "py": "zhang",
+   "start_raw": 39.5839,
+   "start": 39.58,
+   "end": 39.8439,
+   "conf": 0.968
+  },
+  {
+   "ch": "冰",
+   "i": 41,
+   "line": 7,
+   "col": 6,
+   "py": "bing",
+   "start_raw": 39.9039,
+   "start": 39.92,
+   "end": 40.2639,
+   "conf": 0.955
+  },
+  {
+   "ch": "犹",
+   "i": 42,
+   "line": 8,
+   "col": 0,
+   "py": "you",
+   "start_raw": 41.504,
+   "start": 41.5,
+   "end": 41.7241,
+   "conf": 0.972
+  },
+  {
+   "ch": "有",
+   "i": 43,
+   "line": 8,
+   "col": 1,
+   "py": "you",
+   "start_raw": 41.8441,
+   "start": 41.87,
+   "end": 42.1641,
+   "conf": 0.962
+  },
+  {
+   "ch": "花",
+   "i": 44,
+   "line": 8,
+   "col": 2,
+   "py": "hua",
+   "start_raw": 42.4841,
+   "start": 42.465,
+   "end": 42.7042,
+   "conf": 0.937
+  },
+  {
+   "ch": "枝",
+   "i": 45,
+   "line": 8,
+   "col": 3,
+   "py": "zhi",
+   "start_raw": 43.2042,
+   "start": 43.2,
+   "end": 43.3642,
+   "conf": 0.913
+  },
+  {
+   "ch": "俏",
+   "i": 46,
+   "line": 8,
+   "col": 4,
+   "py": "qiao",
+   "start_raw": 44.3043,
+   "start": 44.285,
+   "end": 44.7044,
+   "conf": 0.396
+  },
+  {
+   "ch": "俏",
+   "i": 47,
+   "line": 9,
+   "col": 0,
+   "py": "qiao",
+   "start_raw": 46.7045,
+   "start": 46.69,
+   "end": 47.2846,
+   "conf": 0.846
+  },
+  {
+   "ch": "也",
+   "i": 48,
+   "line": 9,
+   "col": 1,
+   "py": "ye",
+   "start_raw": 47.4846,
+   "start": 47.5,
+   "end": 47.5846,
+   "conf": 0.985
+  },
+  {
+   "ch": "不",
+   "i": 49,
+   "line": 9,
+   "col": 2,
+   "py": "bu",
+   "start_raw": 47.7046,
+   "start": 47.735,
+   "end": 47.8247,
+   "conf": 0.963
+  },
+  {
+   "ch": "争",
+   "i": 50,
+   "line": 9,
+   "col": 3,
+   "py": "zheng",
+   "start_raw": 48.0047,
+   "start": 48.015,
+   "end": 48.2047,
+   "conf": 0.947
+  },
+  {
+   "ch": "春",
+   "i": 51,
+   "line": 9,
+   "col": 4,
+   "py": "chun",
+   "start_raw": 48.2647,
+   "start": 48.265,
+   "end": 48.6047,
+   "conf": 0.965
+  },
+  {
+   "ch": "只",
+   "i": 52,
+   "line": 10,
+   "col": 0,
+   "py": "zhi",
+   "start_raw": 49.2048,
+   "start": 49.21,
+   "end": 49.3448,
+   "conf": 0.926
+  },
+  {
+   "ch": "把",
+   "i": 53,
+   "line": 10,
+   "col": 1,
+   "py": "ba",
+   "start_raw": 49.5448,
+   "start": 49.545,
+   "end": 49.6448,
+   "conf": 0.841
+  },
+  {
+   "ch": "春",
+   "i": 54,
+   "line": 10,
+   "col": 2,
+   "py": "chun",
+   "start_raw": 49.8849,
+   "start": 49.885,
+   "end": 50.3449,
+   "conf": 0.898
+  },
+  {
+   "ch": "来",
+   "i": 55,
+   "line": 10,
+   "col": 3,
+   "py": "lai",
+   "start_raw": 50.5849,
+   "start": 50.61,
+   "end": 51.045,
+   "conf": 0.922
+  },
+  {
+   "ch": "报",
+   "i": 56,
+   "line": 10,
+   "col": 4,
+   "py": "bao",
+   "start_raw": 51.445,
+   "start": 51.46,
+   "end": 51.765,
+   "conf": 0.953
+  },
+  {
+   "ch": "待",
+   "i": 57,
+   "line": 11,
+   "col": 0,
+   "py": "dai",
+   "start_raw": 53.1852,
+   "start": 53.185,
+   "end": 53.3852,
+   "conf": 0.98
+  },
+  {
+   "ch": "到",
+   "i": 58,
+   "line": 11,
+   "col": 1,
+   "py": "dao",
+   "start_raw": 53.4652,
+   "start": 53.48,
+   "end": 53.6452,
+   "conf": 0.768
+  },
+  {
+   "ch": "山",
+   "i": 59,
+   "line": 11,
+   "col": 2,
+   "py": "shan",
+   "start_raw": 53.7452,
+   "start": 53.795,
+   "end": 53.9653,
+   "conf": 0.868
+  },
+  {
+   "ch": "花",
+   "i": 60,
+   "line": 11,
+   "col": 3,
+   "py": "hua",
+   "start_raw": 54.0653,
+   "start": 54.105,
+   "end": 54.2253,
+   "conf": 0.931
+  },
+  {
+   "ch": "烂",
+   "i": 61,
+   "line": 11,
+   "col": 4,
+   "py": "lan",
+   "start_raw": 54.5653,
+   "start": 54.585,
+   "end": 54.9053,
+   "conf": 0.836
+  },
+  {
+   "ch": "漫",
+   "i": 62,
+   "line": 11,
+   "col": 5,
+   "py": "man",
+   "start_raw": 55.0054,
+   "start": 55.035,
+   "end": 55.2454,
+   "conf": 0.929
+  },
+  {
+   "ch": "时",
+   "i": 63,
+   "line": 11,
+   "col": 6,
+   "py": "shi",
+   "start_raw": 55.3654,
+   "start": 55.365,
+   "end": 55.5454,
+   "conf": 0.936
+  },
+  {
+   "ch": "她",
+   "i": 64,
+   "line": 12,
+   "col": 0,
+   "py": "ta",
+   "start_raw": 57.1856,
+   "start": 57.19,
+   "end": 57.3856,
+   "conf": 0.961
+  },
+  {
+   "ch": "在",
+   "i": 65,
+   "line": 12,
+   "col": 1,
+   "py": "zai",
+   "start_raw": 57.5856,
+   "start": 57.62,
+   "end": 57.8056,
+   "conf": 0.985
+  },
+  {
+   "ch": "丛",
+   "i": 66,
+   "line": 12,
+   "col": 2,
+   "py": "cong",
+   "start_raw": 57.9456,
+   "start": 57.925,
+   "end": 58.4257,
+   "conf": 0.854
+  },
+  {
+   "ch": "中",
+   "i": 67,
+   "line": 12,
+   "col": 3,
+   "py": "zhong",
+   "start_raw": 58.6857,
+   "start": 58.695,
+   "end": 59.0658,
+   "conf": 0.864
+  },
+  {
+   "ch": "笑",
+   "i": 68,
+   "line": 12,
+   "col": 4,
+   "py": "xiao",
+   "start_raw": 60.3259,
+   "start": 60.305,
+   "end": 60.6059,
+   "conf": 0.263
+  }
+ ],
+ "lines": [
+  {
+   "text": "卜算子",
+   "role": "title",
+   "start": 1.34,
+   "end": 2.1402
+  },
+  {
+   "text": "咏梅",
+   "role": "title",
+   "start": 2.785,
+   "end": 3.5003
+  },
+  {
+   "text": "一九六一年十二月",
+   "role": "date",
+   "start": 4.26,
+   "end": 6.4806
+  },
+  {
+   "text": "读陆游咏梅词",
+   "role": "preface",
+   "start": 8.33,
+   "end": 10.381
+  },
+  {
+   "text": "反其意而用之",
+   "role": "preface",
+   "start": 11.335,
+   "end": 13.7013
+  },
+  {
+   "text": "风雨送春归",
+   "role": "body",
+   "start": 28.5,
+   "end": 30.923
+  },
+  {
+   "text": "飞雪迎春到",
+   "role": "body",
+   "start": 32.495,
+   "end": 35.6235
+  },
+  {
+   "text": "已是悬崖百丈冰",
+   "role": "body",
+   "start": 37.505,
+   "end": 40.2639
+  },
+  {
+   "text": "犹有花枝俏",
+   "role": "body",
+   "start": 41.5,
+   "end": 44.7044
+  },
+  {
+   "text": "俏也不争春",
+   "role": "body",
+   "start": 46.69,
+   "end": 48.6047
+  },
+  {
+   "text": "只把春来报",
+   "role": "body",
+   "start": 49.21,
+   "end": 51.765
+  },
+  {
+   "text": "待到山花烂漫时",
+   "role": "body",
+   "start": 53.185,
+   "end": 55.5454
+  },
+  {
+   "text": "她在丛中笑",
+   "role": "body",
+   "start": 57.19,
+   "end": 60.6059
+  }
+ ]
+}
