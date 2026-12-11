@@ -2,6 +2,7 @@ import numpy as np, soundfile as sf, librosa, json, matplotlib; matplotlib.use("
 import matplotlib.pyplot as plt
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
+(ROOT / "out").mkdir(exist_ok=True)   # 预览图写到 out/, 新克隆的仓库里还没有这个目录
 m, sr = sf.read(ROOT/"assets/audio/music.wav", dtype="float32"); m = m.mean(1)
 v, _ = sf.read(ROOT/"assets/audio/vocals.wav", dtype="float32"); v = v.mean(1)
 hop = 441

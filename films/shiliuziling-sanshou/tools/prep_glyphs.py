@@ -7,6 +7,7 @@ from scipy import ndimage as ndi
 ROOT = Path(__file__).resolve().parents[1]
 LIB = Path(os.environ.get("MAO_POETRY_LIBRARY", ROOT.parents[2] / "mao-poetry-delivery/library")) / "poems/shiliuziling"   # 手迹图库不在仓库里, 见 README
 OUT = ROOT / "assets/gen"; OUT.mkdir(parents=True, exist_ok=True)
+(ROOT / "out").mkdir(exist_ok=True)   # 预览图写到 out/, 新克隆的仓库里还没有这个目录
 SC = 0.6; PAD = 40; SPREAD = 32.0
 # 图库逐字手工标注的笔画路点(裁片百分比): 有路点落在上面的连通块一定是本字笔画
 MARKS = {}

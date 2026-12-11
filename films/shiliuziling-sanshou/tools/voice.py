@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 from scipy import signal, ndimage as ndi
 ROOT = Path(__file__).resolve().parents[1]
+(ROOT / "out").mkdir(exist_ok=True)   # 预览图写到 out/, 新克隆的仓库里还没有这个目录
 SR = 44100
 def load(p): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",str(p),"-f","f32le","-ac","2","-ar",str(SR),"-"], capture_output=True, check=True).stdout, np.float32).reshape(-1,2).astype(np.float64)
 # 句段(录音时间, 秒): 起, 止, 起淡入, 收尾淡出

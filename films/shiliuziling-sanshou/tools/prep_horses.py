@@ -7,6 +7,7 @@ from scipy import ndimage as ndi
 ROOT = Path(__file__).resolve().parents[1]
 SRC = Path(os.environ.get("GALLOP_SRC", ROOT.parents[2] / "shici-dlh-material/assets/gallop/t03"))   # 奔马素材不在仓库里, 见 README
 OUT = ROOT / "assets/gen"
+(ROOT / "out").mkdir(exist_ok=True)   # 预览图写到 out/, 新克隆的仓库里还没有这个目录
 J = json.load(open(SRC/"joints.json"))["sequences"]["B"]
 CW, CH = 768, 576; HPX = 250.0; GX, GY = 384, 520; SPREAD = 24.0
 atlas = np.zeros((CH*5, CW*4, 4), np.uint8); meta = []

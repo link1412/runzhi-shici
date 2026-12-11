@@ -8,6 +8,7 @@ from PIL import Image
 from scipy import ndimage as ndi
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/"assets/gen"; OUT.mkdir(parents=True, exist_ok=True)
+(ROOT / "out").mkdir(exist_ok=True)   # 预览图写到 out/, 新克隆的仓库里还没有这个目录
 LIB = Path(os.environ.get("MAO_POETRY_LIBRARY", ROOT.parents[2] / "mao-poetry-delivery/library")) / "poems/shiliuziling"   # 手迹图库不在仓库里, 见 README
 
 # ---------------- noise ----------------

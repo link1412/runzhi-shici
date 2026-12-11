@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage as ndi
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/"assets/gen"
+(ROOT / "out").mkdir(exist_ok=True)   # 预览图写到 out/, 新克隆的仓库里还没有这个目录
 TTC = "/System/Library/Fonts/Supplemental/Songti.ttc"
 faces = {}
 for i in range(12):
