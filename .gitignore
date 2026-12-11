@@ -11,6 +11,7 @@ __pycache__/
 
 # media kept locally, not in git (recordings and music under third-party rights, research scans, raw sources)
 films/*/assets/audio/*.wav
+films/*/assets/audio/*.m4a
 films/*/assets/audio/src/
 films/*/assets/refs/
 films/*/assets/calligraphy/raw/
@@ -20,3 +21,8 @@ films/*/docs/PROGRESS.md
 films/*/docs/HANDOFF.md
 films/*/docs/tasks/
 films/busuanzi-yongmei/scripts/*.sh
+
+# native film (Swift + Metal): compiled renderer, generated binary assets (the JSON beside them is kept)
+films/shiliuziling-sanshou/build/
+films/shiliuziling-sanshou/assets/gen/*
+!films/shiliuziling-sanshou/assets/gen/*.json

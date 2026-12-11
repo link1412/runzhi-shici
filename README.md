@@ -11,6 +11,9 @@
 | 作品 | 目录 | 状态 |
 | --- | --- | --- |
 | 卜算子·咏梅（1961） | [`films/busuanzi-yongmei`](films/busuanzi-yongmei) | 完成：43.8 s，1920×1080，24 fps |
+| 十六字令三首（1934–1935） | [`films/shiliuziling-sanshou`](films/shiliuziling-sanshou) | 完成：40.8 s，1920×1080，30 fps |
+
+《十六字令三首》是例外：它是套色木刻，用独立的 Swift + Metal 离线渲染器，不走下面的水墨引擎和片场，用法见它自己的 README。
 
 计划中的各首见 [`films/README.md`](films/README.md)。
 
@@ -35,6 +38,7 @@ films/<词牌>-<题目>/       每首一部片（@runzhi/<目录名>）
   src/shaders/            本片 WGSL，注册为 '<id>/<文件>'
   assets/                 本片资源，浏览器里是 /assets/<id>/…
   docs/                   设计、分镜、调研
+films/shiliuziling-sanshou/  例外：独立的 Swift + Metal 工程（套色木刻），不依赖引擎，没有 package.json
 apps/studio/              片场：?film=<id> 播放、调试、导出任何一部片
 tools/                    无头渲染、开发服务器插件、书法、对齐、音频、笔、颜色
 ```

@@ -11,3 +11,4 @@
 - 进某一部片干活，先读它的 `README.md` 和 `docs/DESIGN.md`。
 - 卡点：念了不止一次的字写上下文，如 `迎春[到]`（`packages/engine/src/film/cues.ts`）。
 - 录音、配乐、研究用的扫描不进 Git（`.gitignore`）。
+- `films/shiliuziling-sanshou` 是例外：独立的 Swift + Metal 工程（套色木刻），不依赖引擎、没有 `package.json`、不在片场里；上面关于引擎和 id 的规则不适用于它。
