@@ -1,19 +1,24 @@
 # 润之诗词 · runzhi-shici
 
-![卜算子·咏梅](films/busuanzi-yongmei/cover.jpg)
+<p>
+  <a href="films/busuanzi-yongmei"><img src="films/busuanzi-yongmei/cover.jpg" width="49%" alt="卜算子·咏梅"></a>
+  <a href="films/shiliuziling-sanshou"><img src="films/shiliuziling-sanshou/cover.jpg" width="49%" alt="十六字令三首"></a>
+</p>
 
-毛泽东诗词的水墨动画。画面全部在浏览器里用 WebGPU 实时算出来：宣纸、墨的洇散、毛笔的笔肚与笔锋、矿物颜料的光学、人眼在夜里的适应，以及主席手迹按朗诵逐字写出。一个仓库，**一套共用的水墨引擎，每首诗词一部片**。
+毛泽东诗词的动画，**每首诗词一部片**，主席手迹按朗诵逐字写出。
 
-*Ink-wash animations of Mao Zedong's poems, rendered in real time with WebGPU: simulated xuan paper and ink, a physical brush, spectral pigments, night vision, and the poet's own calligraphy written stroke by stroke in time with the recitation. One shared engine, one film per poem.*
+水墨的各片共用仓库里的**一套水墨引擎**，画面全部在浏览器里用 WebGPU 实时算出来：宣纸、墨的洇散、毛笔的笔肚与笔锋、矿物颜料的光学、人眼在夜里的适应。《十六字令三首》是另一种画法：套色木刻，用独立的 Swift + Metal 渲染器，只能在 macOS 上跑。
+
+*Animations of Mao Zedong's poems, one film per poem, with the poet's own calligraphy written stroke by stroke in time with the recitation. The ink-wash films share one engine and render in real time with WebGPU: simulated xuan paper and ink, a physical brush, spectral pigments, night vision. 《十六字令三首》 is a colour woodcut instead, made with a standalone Swift + Metal renderer (macOS only).*
 
 ## 片目
 
-| 作品 | 目录 | 状态 |
-| --- | --- | --- |
-| 卜算子·咏梅（1961） | [`films/busuanzi-yongmei`](films/busuanzi-yongmei) | 完成：43.8 s，1920×1080，24 fps |
-| 十六字令三首（1934–1935） | [`films/shiliuziling-sanshou`](films/shiliuziling-sanshou) | 完成：40.8 s，1920×1080，30 fps |
+| 作品 | 目录 | 画法 | 在哪儿跑 | 状态 |
+| --- | --- | --- | --- | --- |
+| 卜算子·咏梅（1961） | [`films/busuanzi-yongmei`](films/busuanzi-yongmei) | 水墨 | 浏览器（WebGPU），用本仓库的引擎和片场 | 完成：43.8 s，1920×1080，24 fps |
+| 十六字令三首（1934–1935） | [`films/shiliuziling-sanshou`](films/shiliuziling-sanshou) | 套色木刻 | 仅 macOS（Swift + Metal），独立工程 | 完成：40.8 s，1920×1080，30 fps |
 
-《十六字令三首》是例外：它是套色木刻，用独立的 Swift + Metal 离线渲染器，不走下面的水墨引擎和片场，用法见它自己的 README。
+下面「引擎」「运行」「加一首新的」几节讲的都是水墨各片。《十六字令三首》不走引擎和片场，怎么编译、出片见[它自己的 README](films/shiliuziling-sanshou)。
 
 计划中的各首见 [`films/README.md`](films/README.md)。
 
