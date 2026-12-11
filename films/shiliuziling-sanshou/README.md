@@ -43,7 +43,7 @@
 需要 macOS（Metal）、Xcode 命令行工具（`swiftc`）和 `ffmpeg`；Python 工具另需 numpy、scipy、Pillow、numba（素材），soundfile、librosa、matplotlib（`music.py`），torch、torchaudio、transformers（`align.py`）。命令都在本目录下执行。
 
 ```sh
-tools/build.sh                                            # 编译渲染器 → build/render
+sh tools/build.sh                                         # 编译渲染器 → build/render
 build/render --root . --stills 2.2,12.8 --size 1280x720   # 单帧检查 → out/stills/
 tools/film.sh                                             # 成片 → out/shiliuziling_1080p.mp4（1920×1080，2 倍超采样；需要 out/mix.wav）
 ```
